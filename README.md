@@ -1,16 +1,14 @@
-# RADIAN
+# Radian
 
 > *Computed, not recorded.*
 
-**RADIAN is a polyphonic physical-modeling synthesizer in structural VHDL. It solves a lossy 2D wave equation on an FPGA mesh of Q1.23 arithmetic cells, and an amplitude-dependent "chaos injection" term stiffens the mesh under load so that hard strikes bend upward in pitch and bloom into inharmonic partials.** You play it over MIDI or 1V/oct CV, shape it with recallable presets and a six-knob front panel, and it streams stereo audio out over I2S.
+**Radian is a polyphonic physical-modeling synthesizer in structural VHDL. It solves a lossy 2D wave equation on an FPGA mesh of Q1.23 arithmetic cells, and an amplitude-dependent "chaos injection" term stiffens the mesh under load so that hard strikes bend upward in pitch and bloom into inharmonic partials.** You play it over MIDI or 1V/oct CV, shape it with recallable presets and a six-knob front panel, and it streams stereo audio out over I2S.
 
 [![GHDL CI](https://github.com/KrasForge/Courant/actions/workflows/ghdl-ci.yml/badge.svg)](https://github.com/KrasForge/Courant/actions/workflows/ghdl-ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Status](https://img.shields.io/badge/status-simulation--verified%2C%20pre--hardware-orange)](#limits--non-goals)
 
 [See It](#see-it) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Verification](#capabilities--verification) · [Benchmarks](#benchmarks) · [Limits](#limits--non-goals) · [Docs](docs/README.md)
-
-<sub>RADIAN was developed as **Courant** (after the Courant number that governs its stability), which is why the repository and some file paths still use that name.</sub>
 
 ---
 
@@ -50,8 +48,6 @@ Rendered from the RTL itself, not from hardware (the FPGA has not been brought u
 [![Plate Arpeggio spectrogram](docs/media/images/spectrogram_rtl_plate_arpeggio.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_plate_arpeggio.mp3)
 [![Mallet Groove spectrogram](docs/media/images/spectrogram_rtl_mallet_groove.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_mallet_groove.mp3)
 
-<sub>Dry resonator from the 2026-09-16 RTL, before the FX chain, physical mallet and plate stiffness were added. Scores: [`docs/media/scores/`](docs/media/scores/). Re-render with [`build_renderer.sh`](docs/media/scripts/rtl/build_renderer.sh) (minutes of CPU per second of audio).</sub>
-
 ### Chaos off vs. chaos on
 
 The same strike on a 32×32 gong mesh in the float reference model ([`model/NLMesh2D.m`](model/NLMesh2D.m), the same update as the RTL): linear ($\alpha = 0$), then with chaos injection ($\alpha = 0.42$). Linear rings as clean fixed modes; with chaos, energy smears across the band after the hit and the partials bend as the mesh relaxes.
@@ -81,8 +77,6 @@ Two boards in a desktop case: a six-layer **Artix-7 mainboard** (XC7A50T, PCM510
 | ![Mainboard, component side: Artix-7 FPGA, Samtec stack headers and Molex connectors](docs/media/images/cad/main_board_front.png) | ![Panel board, component side: six pots, push encoder, MODE switch, four LEDs and five jacks](docs/media/images/cad/panel_board_front.png) |
 
 More angles, both board sides and the module without its dock: [CAD views](docs/media/cad_views.md).
-
-<sub>Some component bodies and the knobs are simplified stand-ins, so these are previews, not mechanical CAD. The case and board renders come from the STEP assemblies via [`cad_views/`](docs/media/scripts/cad_views/), not `make_media.sh`. 3D: [`courant_stack.stl`](docs/media/3d/courant_stack.stl) (opens on GitHub), glTF for the [stack](docs/media/3d/courant_stack.glb), [mainboard](docs/media/3d/courant_mainboard.glb) and [panel](docs/media/3d/courant_panel.glb). Regenerate with [`make_media.sh`](docs/media/scripts/make_media.sh).</sub>
 
 ---
 
