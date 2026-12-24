@@ -22,7 +22,7 @@ MATLAB / Octave reference model and stability study for the 2D FDTD mesh.
   (issue #31); see `docs/materials_stiffness.md`.
 - `VarMesh2D.m` / `spatial_study.m` — spatially-varying coefficient maps
   (damped rim, tension gradient) study (issue #32); see
-  `docs/spatial_variation.md`.
+  `docs/materials_stiffness.md`.
 - `compare_capture.m` / `preset_gen.m` — hardware capture comparison (#27) and
   preset authoring (#30) helpers.
 - `demo_render.m` — musical, non-linear, polyphonic demo phrases for listening:
@@ -62,4 +62,4 @@ octave-cli --eval "quantization_study"
 Generated `.wav` / `.gif` / `.png` artefacts land in `outputs/` and are
 git-ignored. The published demo clips, spectrograms and the linear-vs-chaos mesh
 animation in the top-level README are produced from this model by
-`docs/media/scripts/make_media.sh` (see `docs/media/README.md`).
+`tools/media/scripts/make_media.sh` (see `tools/media/README.md`).

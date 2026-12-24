@@ -3,14 +3,14 @@
 # Current native mainboard — 2026-09-16
 
 <p align="center">
-  <img src="../../../docs/media/images/mainboard_3d.png" alt="Courant mainboard, 3D preview" width="720">
+  <img src="https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/mainboard_3d.png" alt="Courant mainboard, 3D preview" width="720">
 </p>
 
 | Top (F.Cu, faces the panel) | Bottom (B.Cu) |
 | --- | --- |
-| ![Mainboard top](../../../docs/media/images/mainboard_top.png) | ![Mainboard bottom](../../../docs/media/images/mainboard_bottom.png) |
+| ![Mainboard top](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/mainboard_top.png) | ![Mainboard bottom](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/mainboard_bottom.png) |
 
-<sub>Rendered from `courant.kicad_pcb` by `docs/media/scripts/`. Component bodies in the 3D view are simplified stand-ins. See `docs/media/README.md`.</sub>
+<sub>Rendered from `courant.kicad_pcb` by `tools/media/scripts/`. Component bodies in the 3D view are simplified stand-ins. See `tools/media/README.md`.</sub>
 
 The PCB in this folder passes Backplane KiCad 10.0.6 DRC: **0 errors, 0 warnings, 0 unconnected**, with unchanged project rules. Current counts: **2,158 track segments and 299 vias**. See `MAINBOARD_REPAIR.md` and `native_checks/drc.json`.
 
