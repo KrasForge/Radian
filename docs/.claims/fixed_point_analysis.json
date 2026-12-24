@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:53da71aa78085fb5dfcb1bc209c5ce0b96aca70b4c8bff05ea0a586d3af44dd5",
+  "claims": [
+    {
+      "id": "claim_83c203a7ee59437282b8ed4cd1f04f56",
+      "statement": "Q1.23 values are 24-bit signed numbers with 23 fractional bits, and the guard accumulator has 48 bits.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/fdtd_pkg.vhd#L31-L33",
+          "version": "repo-lines-v1:sha256:d638adecfe8722528003acf222ededb2c5be87dc3d7fec3cc3422962d09c5f0f:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmMwYjRiMjU0Y2EzNjA4MmZmZDk2NjNkZjkzNjRhZjNmYjRhOTE3NTkzYzFlMzZkNmUyYjYyMzM0MjdiMWUzMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTFlM2QzZmU0N2ZlZDY2YWM5ODdmNDFjYzI0ZjZlOTRkOTI5Y2Q3N2EzNmZkNzBkMmI0MDRkYzk5NTAxNDUxZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTJjNzljZjQ3OTlkYWMxOTVjMTUwODczMGJlMTljNTQ0Yzk3ZWIxMjUwNDdkNDk3NWI0YmJiNzU4ZmVkZTM5NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDcxMjNkZTE5YTEwOWU2NDU4N2Q2ZGM2NTA0NDY2NTlhZDEwOTkwZjUwOGJmYTFkNTAxMDg0NjQ2MTEyZGU2ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_5c1a864c30b84cc2bcc721ae4088a2ed",
+      "statement": "Multiplication rounds to nearest when rescaling by 23 bits, because truncation adds a DC bias that the recursion integrates.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/fdtd_pkg.vhd#L11-L16",
+          "version": "repo-lines-v1:sha256:e0e6ff5c7f4ad66c7d7ecb8864a5e4d861cfe3cb01959c1d6ac5ce9a0d4e553f:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYzBkY2FkNzQ5NTM3Y2M2ZGU0ODhkNjQxZWRmN2RiYTk0MTcyODkzNzQ1ODkwOGQzZWY1M2Q3ZWY0MGJlMzQ0OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWYwNzA0MzZkOWI2YjlkMjZkYjJjYTQxN2I5NTA0MGY0OWQyZjQ3YjFkOTk1Zjk0NjRkMjNiYTVlZDY1ZmU3ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2Q5MmY2YTJiMWI4MzY3MTFiZjFiZDU4ZDUyZDZjZjQ5MjA2YjQxZThjYzllNjY1MTVlMWQ2MzQyNzEyM2NkMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmJlODdiYzk3M2UxMDkxODBhN2EzY2Y1ZGQwNTFmNTVlYzE2OWE2NzhmZTEwYTRkMWI4NmI4OGIyM2E4MTg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_54a62f82d0d3405ab5080f6ec3ad66df",
+      "statement": "The MIDI front-end's default strike gain is 0.002.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/midi_frontend.vhd#L41-L41",
+          "version": "repo-lines-v1:sha256:674db6a1820f96a72d90b323f2c2db1678af28cef439811536a01b532ec9f435:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjc0ZGI2YTE4MjBmOTZhNzJkOTBiMzIzZjJjMmRiMTY3OGFmMjhjZWY0Mzk4MTE1MzZhMDFiNTMyZWM5ZjQzNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjc0ZGI2YTE4MjBmOTZhNzJkOTBiMzIzZjJjMmRiMTY3OGFmMjhjZWY0Mzk4MTE1MzZhMDFiNTMyZWM5ZjQzNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjdlN2I5NzkzYTA2YmJlMDYwMmU1YmM0ZjdiY2IwODU5ZmQyMTJjYTE1ODYyOTM5NmVkMGZjNTc4ZTUwYTA2ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQ4NDkyYTY5ZDRkNzg2MWViN2VmMmY5MGYyNmJlZjAyNzk1NGViNzM4YmIzNDBlOTY5YTEyYzI0MmQ4NjIxNiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

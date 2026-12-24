@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:1d7ca04556259174fee6930f30988f907d93af97b729ff063c34f8e6ae3bb76c",
+  "claims": [
+    {
+      "id": "claim_16162ecfc7974d2e96bd863282d47111",
+      "statement": "The build script for the playable design exits with an error on negative slack.",
+      "evidence": [
+        {
+          "resource": "repo://syn/vivado/build_synth.tcl#L78-L79",
+          "version": "repo-lines-v1:sha256:1c6c1a5d43b2826b53d234a3852bf26d9ddf275f7435c4963db1885cd16e444e:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTBkY2ZlNjhiYjNkOTllYTk3YjA0YjNjYWQ4YzUxYTRjODgxZDM2MTU3ODVhYTFkODE0NWYwMzRlNzJlOTRmNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOGZkYzY4NTI5ZWM3N2I3YjgwZWI1NDliYWY1YmNhOWQ5NzMyOTNkZDU1YzA2MTA1YjBiMTc2MDc5YWEzYzVlZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNjFjZWY4YTJhNWYyMjk1NzcyNTc2Y2JhNDA1OWQzMGI3ZGMzNGNjMjQ2YThkZmU4YTFmZDJjZTBjMTU3YjRkNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzJhZmQ5NTg3NGY4MTlmNGZiNDMwNWIzNjI0OGFkY2JiY2Q1ODY1MDBmYzQ1NDViYmI3MzNhMjI0MzBjY2UzYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4ad57ecb64f14f91bbda40a42ce7c3bd",
+      "statement": "The Arty constraints declare the clocks asynchronous and limit bus skew at the pickup crossing by the name of its holding register.",
+      "evidence": [
+        {
+          "resource": "repo://syn/vivado/arty_synth.xdc#L73-L78",
+          "version": "repo-lines-v1:sha256:16ff49d005759cf73afec405e9b4586f77f412c08aae3bf8e52d8387742006fd:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2Q2ZjJlOTFlYzE2YzQyMTljNjc4NTM4M2JjMzAxMDkyNGJiMTYxMWU3Y2ZmMThlZjk3YTEzNmMxYzE0OGRiMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTE2OTY2MzllNjE1MTUzNWU3ZjA4OTkyODYzMGNlZTFkYzFjZjAxMjkyMTQ2ZmMwOWNkZjJiZGE5ZDhmNjhjNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDA3MzNmNTc1NzA0NWNmMGZhM2YzNDUwYTI4Y2UxYTg1MzdjZGZkNDEzNGQzN2U4NDdkZjBjN2Q2MmJhNjAwYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzliMzJhMjAzYTMwMmJiN2M1YjJiOTVmMTg2YmZiOTQyMDE1NmQzZTQzNjViOGYzZjU2ZGYxYzIzNWIxZmJiOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_ea9e71035209488296d3a74372dda6c8",
+      "statement": "The Arty wrapper derives the audio clock as 1000 MHz divided by 81.375.",
+      "evidence": [
+        {
+          "resource": "repo://syn/vivado/arty_synth.vhd#L103-L104",
+          "version": "repo-lines-v1:sha256:9c18eadecfd9b5e5542ec2a4deaf0e7e4b6c43d3aa44b64cafce19d41efdf7cc:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjQ0YTg2MjQ1YWYzMjE5MDdlNjNkZjk4ZTFkYTdhZDBiYmVhYzA4Y2U1M2Q1NDdhMTU0MmMzM2VlYWE1YmVlOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWE5NzlkM2Q1ZGRmOTdiYjljNzA2YmNhOWQyYzJiY2E5MmUyNzExMmYxNGRiODA5NzVjYWVkOTNiMTBkMzEyZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2MyMDdjN2YxODA1MDM5ZjA0YTVjZDIxOTM5NjEzM2ViNmQ3YzA1N2U3ZWQ1NDNmZTY2NGVjMjBlZTNiMTc2YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODEzYjk3MmQ0ZTliYzQ1MzYzMzA1NjQ3YTIwYTliN2M0MGFmMzE3ZmYwMGUwMmI0ODQ3OWIwZjk5OTg2MjVkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_3a60b80b8b81425595c71b1e6281b6ec",
+      "statement": "The codecs have no control port; clocks at a supported ratio are all they need.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/i2s_clkgen.vhd#L5-L9",
+          "version": "repo-lines-v1:sha256:2dd82578d9659914212cf7ecfd0fb126807495ad0f414be959c0db21d2de7e57:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTU5ZWFiOGI3NjEyMTM1NGI2MjVlZjNmNzViMTg5M2ZmZGU4NTkwZjZlZTViMTg5OGNhNGEzZjJmOTMxNTMzYiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTg2YTMyMDk1NzNkNzA5MjQ4M2QzN2M2MjA5N2UwODQ2ODU4ZGRhZTIxOGI0YTViZDQ3NjViMTM4NjRhY2YxNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzA0NDU5OGZiZDdlM2JmODU0ZGEzNzdjODg5YWViNWNlNGVjY2I3ZTY0MTk0NTk4MjkxNTMyMzY0NmU4NzQ1NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDEzMTFlOWI2ODQ1NDE2NjY2Y2Q0NDAyODJmOWI5ZjE3OWIwZjM3YzFmZDczZTY2OWU1YTRjMDUzZTQyODRlZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

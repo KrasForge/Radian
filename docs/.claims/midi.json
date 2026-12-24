@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:ab54766aa0a5293f58b98a8c4837595bc44dd4761b0f12b5aa7276e3d3e601fb",
+  "claims": [
+    {
+      "id": "claim_1633c2d521804f0f840c82066bda3f8f",
+      "statement": "The note table solves the discrete dispersion relation: 4*sin(pi*f/(fs*OS))^2 divided by the mode eigenvalue, limited to 0.45.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/musical_pkg.vhd#L32-L35",
+          "version": "repo-lines-v1:sha256:c960519bb36d2b02e22d4ab4ce1ebde1d15b6c00a9f8e0b489013fb063094d7e:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzM3YjllNWZhYmQzZjYxZTdjZDY1MWM2NDhiYzYyYTg0OTIwMTBjZDY5YzcwNGFhYWRlN2M3ZWEwZTYzNmU2NSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGE3OTVlNDg4YWQ0NTA2ZTRiN2VmNWEzZDMzOThmYTQ5YjliOGY3ZTUwZmI3YWU5ZWUxN2IwNGUyYjgwYTMzMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTAzMGFjNTdhMWU3MmFhODE1OTA3MmMyNDE2NjEzYTA2Nzg3NmEwYTkyY2M2ZjE3MDkxYTRiNWZhMTFmYWMxNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjFjMzA1MjZlMzliN2RjMjVjOTA2MDg2ZGU3MWI4NDA0NzgyNDE5ZDlkYzA2Y2Y3N2I3Mjk2ODUwZjFmOWIwZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_76cad1503c5b4a89a0a8b2bd60e71021",
+      "statement": "The mode eigenvalue depends on the mesh size and on fixed or free boundaries.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/musical_pkg.vhd#L19-L25",
+          "version": "repo-lines-v1:sha256:a5c750acfcda6c3cf316119d9387d2b116c313f745130e17439b9b39f1d37b6c:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU2MmU2ZjQ2YjVlNGU4ZmJlNjhhMGNjNzcwMTY2Mjk4Y2M2YjA3YzI0YzViYzI3MDAwMjI5YTRiNDY1MDZkYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWY5MGQxODY1YjYzODMyNzY2OTE5NjBiZjBhNzYxMjgxYmI0Mzk2NWFkY2NkYWNmNjJhYjgxYTg1ZjIxNjk0NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjI1YTRlN2ZiZmZlZDRkM2M1YjZlZjYwOGFhYzM4Yzk2MjI1MWM2MWY1M2U5OWMxZDE1MDQwYjY1ZWY1NTg4YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjU1MTQ3YTE3ZDRlNmU0YTExYTEwMzVmNTM2ZGFlMTlhZDJiZjM2ZGI4MmUwNWJjN2U5MDNmNmMxYjM5NDMzNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f59350fc8a974682826a44ab672cea2d",
+      "statement": "A normalized tension of 0.25 keeps concert tuning.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/musical_pkg.vhd#L37-L37",
+          "version": "repo-lines-v1:sha256:71991e7b2624ea3854820f4264768566bc2dd80a474f4accf57ee0c83e80135f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNzE5OTFlN2IyNjI0ZWEzODU0ODIwZjQyNjQ3Njg1NjZiYzJkZDgwYTQ3NGY0YWNjZjU3ZWUwYzgzZTgwMTM1ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzE5OTFlN2IyNjI0ZWEzODU0ODIwZjQyNjQ3Njg1NjZiYzJkZDgwYTQ3NGY0YWNjZjU3ZWUwYzgzZTgwMTM1ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzAyOTI2YWM0NWQ2MjA2NGM2MmE1ZWQ0YmZhNDljMmMxMDBhYWE1ZWE0MDVkOTIzOTkyOWZmMWQwZTBiMjcwMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjYzMzliYTM5M2QwOTc1YWNmNTE5ODRkMTBhMDMxNjllY2ZmYWJkNzkyMzNmZTVhYzg0MjU3N2EwZmM0M2NkYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_dca5943137754f908b885c1eb05029fb",
+      "statement": "By default MIDI velocity does not change the chaos coupling.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/midi_frontend.vhd#L42-L43",
+          "version": "repo-lines-v1:sha256:a952d2d20bc2b6fd5668b1bbd356bce369c2c97516f61c66c08ac834fb9efebf:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTNjYzFkMGZlNjFkMDBiOGNiZTM4Y2YxZDA0NmNiYjI1Njk4Mzg0ZTNhOTA2YzgxZDU3NTFkYzFiNWEzNjIyOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGNkZThhNzYzODg5MTM0OTBhMmZiOGU4MDI3YTMwNzgzYTU4YzRjMDM3MTg1MmE1MmZmMDgwYzAzZTQ5ODVmMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTRiYzEzZTgxOWI3MjNiYzQxNGZmMWUyMjY5NzFhZmE5YTk5NDA0M2FlMDFiNWJkYTM3NTBhYzU0NjgxNjE5OSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjAwYzVlZDk1ZTUxNjY2MzNlYjMxYzk2ZDVhNWQ2MDVkNTQ0OGY1ZGNmY2Q1Njc5M2VmYzZmOTUyMDM5OTc0YiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

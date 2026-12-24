@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:5b2727fd5c36d129102a3f001c215fc411a3e7b49e2b05e342c9375ea74dcd72",
+  "claims": [
+    {
+      "id": "claim_4220ffc305094dd59b231e8c018c338f",
+      "statement": "The mallet's velocity changes by the contact force divided by 128 and its position by the velocity.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/physical_mallet.vhd#L4-L8",
+          "version": "repo-lines-v1:sha256:97377c46e4da691f354d16bdea0498fbf2b57181e2ce3b002170f97413b9091d:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZGNiOTQyYzRjM2Y2MTA1NzFmZjZiZDBhODY5ZDk4YmI0NzM1NTEzN2UxYjgxMTg4NzE5MjA0OTE4YmVkMGNjMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2RiZmZlMWZhNDZhMzY5ODAwNzdmZGYyMDFmMmUyN2QwNjVjNDkzYzk4MTYyMjRjYzA4MTk4MjNiMGVjZDUxOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDQ1ODU4MmJhNmNhY2M4ZTU2MmFiMDQ5NDUxNjNiYWVlZDg5Yzk3ZTNjZTVlODM1Y2U3ZTBlYjIxYTFjNjQyOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMmU0NDA0NDM3NDE4OTY1YmNmODc2ZTliOTAzYzA1ZmU3NGMwMDAyMzlmNGYwMDc1M2I0M2Q5NWNiYzQ0NjQ3OCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_2462f245e0a34ccda7987e16eb0315a5",
+      "statement": "The mallet's contact lifetime is bounded by MAX_AGE, 2047 steps by default.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/physical_mallet.vhd#L23-L23",
+          "version": "repo-lines-v1:sha256:257a65fc9e20b68b32383023931dc7861bfeb62c8b5957cee59601c0262c82e6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMjU3YTY1ZmM5ZTIwYjY4YjMyMzgzMDIzOTMxZGM3ODYxYmZlYjYyYzhiNTk1N2NlZTU5NjAxYzAyNjJjODJlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMjU3YTY1ZmM5ZTIwYjY4YjMyMzgzMDIzOTMxZGM3ODYxYmZlYjYyYzhiNTk1N2NlZTU5NjAxYzAyNjJjODJlNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGM5NjE5MGNjNTRlZTcwNGYyMTZlNmIzYjAyMTgyMzc3MjVjOWQwYTI0OTJkYjFmOTUwMWIxNzAxOTYyYjhmMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZmYwZDNiMmFkNTNjOTJhM2M5NDM2NzI1NThkMGU2MGI4NmNiYjU1MGFlZTlhOTNlYWY4NjczZThlZTRhNDViMiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7196bfe9f9d74173857d89e913700c08",
+      "statement": "STRIKE SIZE selects one of four footprints from its top two bits.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/physical_pkg.vhd#L118-L118",
+          "version": "repo-lines-v1:sha256:198e20b9538886f57a97e95ab066700f27d33c9faf537dbf4c768f73c815594f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTk4ZTIwYjk1Mzg4ODZmNTdhOTdlOTVhYjA2NjcwMGYyN2QzM2M5ZmFmNTM3ZGJmNGM3NjhmNzNjODE1NTk0ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTk4ZTIwYjk1Mzg4ODZmNTdhOTdlOTVhYjA2NjcwMGYyN2QzM2M5ZmFmNTM3ZGJmNGM3NjhmNzNjODE1NTk0ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTJlNWE3YTJjZjdjY2RkN2E3YTBlNzUyZjJmNzI2MGVmN2FlNmI2ZjhhZTM5ZDQ3YjQ2YTk3OGI3N2Y5ZmIxOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDY2MzcyNmU4OTk4ODFjOWJhMGNlOWMyYTcxNjI5MTUxZDgyOTE3Nzg1YjRlZTFkM2VmZWU4ZjU5ZWQxNjdiZSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

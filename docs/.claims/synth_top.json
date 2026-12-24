@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:3c7b5e68f3c4ca9702ab752a227cbc2f5110234d5733cec4f19bdfea23d3cc48",
+  "claims": [
+    {
+      "id": "claim_eb34e1bd27fa483fbac2880b039aeece",
+      "statement": "In AUTO mode the newest MIDI note-on or CV gate claims the source, and register 9 can force MIDI or CV.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/synth_top.vhd#L253-L268",
+          "version": "repo-lines-v1:sha256:8ff1e0a136298798ddb620cc1a66e868276e8533f6942908611b8548167c86ba:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjMwNDU5NTM5OTU1MDRmZTJmNWIxNzljNDRlMzRiOTA1NGMxNjU3MzkzMmVmMTAyOTQwNWFkZTY0ZGU3OGViMzMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM5ODY5M2IyYjhiMWVkNmQ4Y2JlNzU1NjdjYTg0ODQ2M2RjMDYwYjc4YzEyMDk0ZjkzMjBkNWM0YTlmYTIxOGMiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImZkMjU1MmE5MTRjOGVhNDE4OTFhMzZmN2EyZjVmNTdiMDFlMDAwNTg1NmJhYjkxYjIxM2EzM2UzYTFmZDMyMjYiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImQyODkzNThhNjIyNWYwMDVlMGQ2NTJhNjg3NWM5ZDNiZmM5ODZhNzI5MmRhM2FlNGZjNWI3ZDBhOGRjODVmZWYifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_b673c6a2592844b992dcda7f3223e942",
+      "statement": "Note-offs from the inactive source still reach the voice allocator.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/synth_top.vhd#L270-L271",
+          "version": "repo-lines-v1:sha256:4d3109321b1a38e81c0914d29cb5b49238c456ba8d4218a0c617090edb287193:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmQ1ZGQ0YWZiNDY1N2UwM2JkZGY4NjE0NTkzZWJjMzcyNmRjMzNkNTE2YjU0MDExZjkxNDNiYjhmYTFjZDY4YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY4N2NmMmQ5YjJlMGY5YjhjMTA1Nzg1OGRiMTc1ZDQ1NTg5MGJhMjg5MmIzZDAzZmU4ODdlM2Q2NmFmMGY0NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDY1OWJlNTc1ODRlZThiZTc3ODFlNjdkMDllZjA4ZjE3NTM1YTE3MWY5ZjNlZWZlZmU5ZGJhYTQ0YmRlZTgwNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMzgyZDRiZTY3NDYyZjMyZDlkZTc5YjZlMzFiMGZjMmE3NWU0M2ExNzU3NjA0MThmZjYyNTFhODA5ZTI2Yjk0NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_af0b4efd72d749579413dd58ee613817",
+      "statement": "cdc_word sends only a toggling request bit through a two-flop synchroniser; the data is read from a holding register when it is stable.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/cdc_word.vhd#L10-L22",
+          "version": "repo-lines-v1:sha256:e71cbc59873bb0bfcf033681f29d3e70abe424aed028a1bb35a6acf6930f9044:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjdmNWY1MDNhNTkzYTMwNzkzN2FhOTViZmRmZmI1MGMzMjE4ZTdkYmFjNDQyM2JjMDNiNWY3NjIxZjdhOWQwMGMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjM0MmFhYWVhZGE3MWVhZDRiMGZjZjlkZDhkYTAxMzk1ZjAxYjcyYzkxMDdkNzc3ZTk3ZGY4NDc3NTNlNTAyNzYiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjU1MTVlZTYxZGJhMjQ5ZGI3ZWFmYmIwZmY2OWRmNjY2ZmY2MWRmMGE5NmY1Y2M1Y2JiODEzOWQ0ODJjZmQ5NzUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImI2NWQzZDRlYTNhOWM4YTA1MmYyMDMwODQwNGM4MWM2NjM3MjNiMDczMGNmNGZjZjRkZDI5MmIzZTc1MTZjYzIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_7054b666c20644718c4541fcc96ce703",
+      "statement": "The delay memory holds at most half a second.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/fx_chain.vhd#L31-L31",
+          "version": "repo-lines-v1:sha256:f3ee61f5eff759720727f6571a2d4adcc94c6b375e725a99d9b0abfef5e421c6:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNlZTYxZjVlZmY3NTk3MjA3MjdmNjU3MWEyZDRhZGNjOTRjNmIzNzVlNzI1YTk5ZDliMGFiZmVmNWU0MjFjNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjNlZTYxZjVlZmY3NTk3MjA3MjdmNjU3MWEyZDRhZGNjOTRjNmIzNzVlNzI1YTk5ZDliMGFiZmVmNWU0MjFjNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2NlZjRiZTQwZTM5ZWM5ZmIyZDA5NjA1OTYxZjQ0OGNmOTY5Y2EyMGFjNzNkZmY0MDQ0NTVhNDM5ZDM5YjNiMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWZmY2ViZDI3MDY4ZTZhZmRlNjcxYWVmMTE4MWZkMmMwM2RmYjk0ZTQ3ZDI2MmE2Mjg0ZTM0MzBlYTdjMDJkNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e92f9af6175c439e96f8cb7d9ec29642",
+      "statement": "The output gain defaults to a shift of five bits.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/synth_top.vhd#L50-L50",
+          "version": "repo-lines-v1:sha256:e7117b826787a9aa8c048572d2070deddad9302efb96e8ec80719f1cc9f41b06:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTcxMTdiODI2Nzg3YTlhYThjMDQ4NTcyZDIwNzBkZWRkYWQ5MzAyZWZiOTZlOGVjODA3MTlmMWNjOWY0MWIwNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTcxMTdiODI2Nzg3YTlhYThjMDQ4NTcyZDIwNzBkZWRkYWQ5MzAyZWZiOTZlOGVjODA3MTlmMWNjOWY0MWIwNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTc3NzBkMjhkOTMxYjg5MjgxODUyODk2OWE0Y2VjMTRmOGMyYjM2YWI1OTQwOGRjZTI5M2ExYTE4NzhkNDcxZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDNlNWFlNmJkNGJjZDA3YzIzNTY1ZGY0YTYwZjgzMTE1MTI2YTM1NTAyY2Y2MWQ4ZThlMjY5MjQ2NGQ5OGE3OSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

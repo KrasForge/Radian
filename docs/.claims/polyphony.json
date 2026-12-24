@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:620567951d99581ab507983a3d1b9a40780e37fc0be4ee2bcea791baec6d48f6",
+  "claims": [
+    {
+      "id": "claim_4f4891e692344bf59ee16ae12f536bbd",
+      "statement": "The allocator reuses a voice already playing the note, then the lowest free voice, then steals with a round-robin pointer.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/voice_allocator.vhd#L10-L15",
+          "version": "repo-lines-v1:sha256:1925f6c1219850786bc94a9c11472f25c0c830db6c8d3994503f61a8a7da7b10:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGMxZDQ4YTM1MWFiMzNlZmM1ZDRkN2RmYzBhOGE4YTc3Nzg4MmMyMTZkOGMwODhkNmM5MGQ5MzYwNWI4MmRlMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDgyYzYwOTU1NzdiOWIxODA1MjYzZWNjNDcwZDM4MTQ1MmZmN2QxOWVmMDM0NDlhYjQyMWU1NTY1ZjU3N2EyZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDk2YTNkNTgyODlhNDEwOWExYWMxYmJjYTgzZWNjYzg3OWU4ZTA5MTJkYzgyNzRkMzk2ZTAwNDU1ZDgwYTYzZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWE5NGU1NzI2NWU5Zjg5ZmViMmVhYmNiZWFmMWY5MjE1YTljY2IxZjM4ZmE1ODkwYjU3MDQ1MTYzOWQ1ZWVmYiJ9"
+        },
+        {
+          "resource": "repo://src/rtl/voice_allocator.vhd#L89-L93",
+          "version": "repo-lines-v1:sha256:9a3d3f28421595e2c224f88e1bced7a56ccb951dbbecc17c68509fc9acbc5b84:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2FkN2ZlZjJkODU5ZDU2NThjNjVmOGRkZjc1NDNjNGM1MGFhNGQ1ZTBiMzg1ZTUwOGQ1ZmJiNGEyNTZiMDhjZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjJhMWNmODVhNmNmZDk1MzY1OWQzNTgzYTZjYjZhMTE4NDY5ZWFhNzk2MGMwZmY2MzA2NDE1MjAwYTkwOTBhZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjZmZWIxNjFmYTAyM2JkNzMzMDA4NTVlYzI1MzY5ZmQzZWMwMDJhMTJmMzdjYzM5MjZlYmIzYzdkMjAwYzJhOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjdlMjZiOWUzMTcxOWI2Y2JkMTkzOGJjYTc1MGFjN2I5NGQyMTUyZGU2MmM3NDFiZjQzYWNiMTU2ZTRiY2JhMCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_1b5fea86ebad4eecb2d6a2e10ade1515",
+      "statement": "A note-off frees every voice with that note while its natural decay continues.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/voice_allocator.vhd#L101-L106",
+          "version": "repo-lines-v1:sha256:1bcfcbf397761e9779a94fd5f8bdaa481ff5b7875bc7f335972d4331dbd21cc3:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjkxY2ExZmRiNGNhZmQwYzhmMzdiNDdhNDYxMzE5NTEyNDA3NzlkODc5MTRkNTZmN2RhYjAxNWJmNzNiNmQ0MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWE1ODYxYmQ0OTdkYTU3ZTdhYmZjMjMyNDk5NDYxNDIwOTg4YjBkZWVjMmUwNGMyYjcwMDI2ZWRhNGVkNTgwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiN2QzZjQ3Y2YwMDIxMDY0OTM3MThlYzhlMWU1NmIyNmJhYTBlMWVmZDM2MDhhYTNkN2NmMTQwZmU4YzlmMTRiZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNmQ5ZDY1YjNkMTQ1Y2ExYzU0MDQ0MmQzZWI1OWZlNmQ3NWVlM2Y4MGYwNzFjZjUzNWUxZWNjNWQxZmUwN2NjYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_89532bf64eaa4a0d8bb37acb222a11cf",
+      "statement": "In musical voices, a strike varies its level by 1/32 and moves the pickups by at most one node, from a shift register reset to a fixed value.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/poly_voices.vhd#L121-L122",
+          "version": "repo-lines-v1:sha256:80788c710b8b2ed2e01c7439a7fb4cacf48f09c7cd5f74dc65c784b73f381591:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjEyNDU5NDIzZDFkOWMyYzkzMDI3NjZhMGI1MzI5MWY5Y2ZiZWQ1MWFmYmI0YjY1ZThjZjc3YjQ2YTUzZTEwOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmViMzAxZWVhODZkNjM5YTI1OTUwNmVjMmZhYmUwYmY1Mzg1OTE5Y2Q0Mjg1NmZhZTM2ZTFmYzA3MWI3Yjc5YSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYjIyZjllZDZjOGY0M2YzY2Y3MmZlN2NlMjZkMDQ0YTE5MzMyZGZhN2IyMTQyODM3NGRmMDA4ZDcyOTI1MTMyYyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMTVlNGQzY2YwN2NkYzE3ODdhODkzMzI1NDQ1OWIyMjZkMjhjNWU1Mjc4MjdkM2NiMjY1OWM2NGJhYWVlNjU5YyJ9"
+        },
+        {
+          "resource": "repo://src/rtl/poly_voices.vhd#L128-L130",
+          "version": "repo-lines-v1:sha256:92c3c52cbad0bb9a3d9e1e9c16cabf79cc8d920a3c7fa0d6b62febb0faff3db5:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTNjMzZkODRmMjI4NDM5ZDEzZDI4MDgxMTYwZjliMjQxNzg0NWRkMDgwODI0Y2VjMWMxYmFiNTZjMjk1NzIwMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzYyODU2MWE0ZmY5ZDYwOTA4ZTQ3Njg4ZDYyMzljZjIyYzNkNDZhZDllNmNkZjdjYTg1ZTY1NTc2YTNlOTA1NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjVjYzNmMTgzYjczZmNjNTZmYjQxMTQyZjJiODQ4OGUzMTkyYjRkNTRhNjg4YmY0YzA1ZmFhMDRmMzE4YTk1MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZGNjYThiODVkZjI1ZTY0NzVkN2FhZjVjYzlkNmUzN2Y2YmFiYTAxNjQ2NWFhNzgyYTUyMmYzNTRiZGY4Y2ViZSJ9"
+        },
+        {
+          "resource": "repo://src/rtl/poly_voices.vhd#L168-L168",
+          "version": "repo-lines-v1:sha256:2fbb4b3b41c6a98aa8c31f133027a98c40e025019301fdf093e9e596211005de:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmZiYjRiM2I0MWM2YTk4YWE4YzMxZjEzMzAyN2E5OGM0MGUwMjUwMTkzMDFmZGYwOTNlOWU1OTYyMTEwMDVkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmZiYjRiM2I0MWM2YTk4YWE4YzMxZjEzMzAyN2E5OGM0MGUwMjUwMTkzMDFmZGYwOTNlOWU1OTYyMTEwMDVkZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzlhNDBmM2UzNzlmMTllMjFjZDc0ZWIyYzhmYjYzMmYxYzYwZThhYzI1YmYzOWI5ODc1YThjMmQwN2Q2ZDViMiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDhkMWNmZjhkYzkyYmRlMWI3NjU2NjMwYmU3NThmYjg5Y2RlYWQ1ODRjY2ViOGU4OTIzY2Y5ZTJkM2U1MGJjZiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_815348465c754c85b9529b318fc9e18f",
+      "statement": "The mixer multiplies the sum of all voices by a constant reciprocal.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/poly_voices.vhd#L304-L305",
+          "version": "repo-lines-v1:sha256:1c018120fa64e45766b4c1560c5a28cfeec1ab7aa2021657db14d5c82637af4c:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTI4ZTQ3OTZjNzhiNTA1MmRkZTE4ZDFiMWExMGRmNzRhNTA2ZGMxNTNmN2JlYTk3YzQ2MDhmNmQ5OTE1Zjc4MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWU2ZmQ0ZDYzNTQzNmQyZDIzYzhhYzVlYTAyOWY0MTU1NTJmNDE2N2M3ZWE5NjFiMzYxZmEyMDM3MWIzZWZhMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzE0NzQ3Y2NhMGMxNjMxOGIxNzFkZjViNjUzYzAyN2E2YzQ4MzRmOWUyMmM1NWRjOGQ4ZmFlMzcwMzNjN2FjNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTc5ODQyZjk5ZmExMDE0N2E5NjAwZDg4MjZlMThjNTZjOWZhMDE5YjM2MGI4ZTNlOTVjMjUwMWJmYzZiMDk3OSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

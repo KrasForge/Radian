@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f1f4945cd107c2a5a17f007e228e794672838d3c99c28abb675fae129893becd",
+  "claims": [
+    {
+      "id": "claim_c5118f7735d246fbbfa4f00a121cca22",
+      "statement": "The CV front-end defaults are CV_SCALE 192 and CV_SHIFT 16, made for 4096 counts per volt.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/cv_frontend.vhd#L19-L20",
+          "version": "repo-lines-v1:sha256:cefa65d4e7535c9ac5f4222c41645e4f1622b84d96668f3010976f2f92699d40:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYjU3OTllYjdiNWU1OTE0MzY5MGZiNTgwZTA4OGE3ZmFhZWM4YjIzNDM5MDZkNjJjNGUxOTczNmFlZDRlYmFhMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzFkZTdhNWI1MmZmZDQ4YjBhOGUwMTRjOTZkMDM1MzdmZjY0Y2I1NTNkMWViNTI4YTcxNmU0ZjhjODA3YTU5ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNzg3NWEzYzRkNWE2OGJjY2FiNDY1ZmZlMjQzZWU4NTA0ODMxZjBlOTA5OWI1Y2I1ZjlkZTk5NGVlM2I1YjlkZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTE4YmJlMWQwN2NiMGQwNDQ0MGEzOGFhYmVmNTc3MzFjNGE4ODM3ZDkyYzM1MTJhNzAyYWMzNGZlOTU5ZTU1MCJ9"
+        },
+        {
+          "resource": "repo://src/rtl/cv_frontend.vhd#L44-L45",
+          "version": "repo-lines-v1:sha256:16d222b437cf023c4854a9fd554acbea013139adae1404b3df3e8a463ad7acfc:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWJhZDRhYjkzMzEyZGM0MTlhNDRhNDhhODcwZjIyMjEwMTZiMTRhMThhZjA3OTAzNDM1ZmVjNTBkNjRlMjk5MyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzJiMWM2MGMwZThjOTE0ODQxMmYyNjdiZjYwZTM1NDVhNTBjMTMyYTBlZTkxOTdjODJlNmExNDhjN2FiOWFjNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNGM1YjI3MWRiMzJjMzYyMWNmYTBmMjVjNTJjNjM0ZjJkMzRhMTYxZWZiZmM3OTdkY2Y2NmNjMTE1NWYzOWVmYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjZiYjY0YTkyMmE3MDIxNmU4ZTRhOWNkNTBhNzg0NGM5MGU5YTZjZjNhNWE2ZDM4OTI2ZmJjMTg1ODU3MzRiNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4a123afa78234f73898fe3d8fec1305c",
+      "statement": "The custom board's ADC gives 819.2 codes per volt, which needs CV_SCALE 960.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/adc_mcp3208.vhd#L31-L35",
+          "version": "repo-lines-v1:sha256:75ffc08330aadccfc1051bd765ad3c4d87ca85efd4f1419a4ffee4c8cf432a14:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzU2Zjc1ZDRlOWMyZmIwZWNmOTExMWJmNzVkNDIwYmY0MjRkZWEwZDcyMGNlOTk1N2ViMzZlY2Q3NDhiMDU5OCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQyYWFhZWFkYTcxZWFkNGIwZmNmOWRkOGRhMDEzOTVmMDFiNzJjOTEwN2Q3NzdlOTdkZjg0Nzc1M2U1MDI3NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGQzZjgyMjQ0ZGI2NTIwYzM5MmM3MmRlNTJkZjAxODRkZjkyYmJlMGFiNjliMWQ2ZTQ2YTRlYTEwZTIwZjc3NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2M0ZmZiYTliY2RmNmFhZTg2YjZlNzdiMDY1NjNjZDBlODhhMGYwYWNhNGQ3N2NmOWIxZjljOTQ5NDc5MjAzMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_63c7f1b0e8c245edbbde53d5361c86fb",
+      "statement": "synth_top instantiates cv_frontend without setting CV_SCALE or CV_SHIFT.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/synth_top.vhd#L245-L246",
+          "version": "repo-lines-v1:sha256:f8fb6ac8235d17ac7fbeae973f3b01534635161f70bbe5fd64bb468562b78dfb:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTI1NGNlYTdkMDJiYTFjMmNiNTg1YzMxMGM4ZjVkOWY3NDk5ZmMxOGVkNTIzZWU1MDY0ZWU0YzgzODk3ZDU2ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWVjZTBmMGQ0MjYwZDNkY2RjMjU0OGNhNDAyMTY3MDU5NWY3MTBiMjg4OTZmYWY4ZWIwOWIxMjljZjQwYWJkOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2ZlMDA2ODAwZjVjZDlkOTU2NzEyOGUxODMzMmU5ZjgyYTA2NDAxNzAxM2JkNjYzZDc5YzcwMzgyNWUwMTNhZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2Q2ZjViYjVhYWQyZWVjOGZkMjQ0YjVlODUzNjlmMWQzNGY1ZGUxODI2Y2Y4NzMxOGE1NGQ3NTIxYmE4ZTg0NiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8d1f9229937f4525b7d914c2ad02a469",
+      "statement": "The gate uses a fixed strike velocity of 100 and mod CV raises alpha up to 0.3.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/cv_frontend.vhd#L57-L59",
+          "version": "repo-lines-v1:sha256:6c9bb722aa9850f352ea87b3dc1573ad2321064590c8604932a0fa2ef6181be2:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGUzYjdiMTNlOTViYjU0Y2ZhYWM4ZGNmOGRkZjdmZWU4N2EzMzI3Y2ZlN2Q2MzQ1YTY4NTE0NzYzMjU5NjhhNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNGQ1MTQ2ZmI5YjgyOGI2NWM3ZmQ1MjEwMTZlMjBkMzM3YjI2ZDc2YzFkYjg3MDhjYThhZmI0ZWM2NmYyYzVjOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2QwOGEyOWZhODQ3NzdjYThjYjkwNzUyZGQyNThlNDA2YmExMjQwM2I5ZjM4OWFjY2JmNmZmZTNmMWFiZGUwNyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjAwYzVlZDk1ZTUxNjY2MzNlYjMxYzk2ZDVhNWQ2MDVkNTQ0OGY1ZGNmY2Q1Njc5M2VmYzZmOTUyMDM5OTc0YiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f7288dff8b325da7984058ddf7908dd5f811de71fea6d8275b3aa899b98b1705",
+  "claims": [
+    {
+      "id": "claim_fd76e578d9b643179381e52010bb642b",
+      "statement": "Every file named *_tb.vhd in src/tb becomes a test.",
+      "evidence": [
+        {
+          "resource": "repo://sim/Makefile#L17-L17",
+          "version": "repo-lines-v1:sha256:342827617879610801075c8b183d81f5cde7f25d9aa5d6691f39aba303e3e612:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQyODI3NjE3ODc5NjEwODAxMDc1YzhiMTgzZDgxZjVjZGU3ZjI1ZDlhYTVkNjY5MWYzOWFiYTMwM2UzZTYxMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQyODI3NjE3ODc5NjEwODAxMDc1YzhiMTgzZDgxZjVjZGU3ZjI1ZDlhYTVkNjY5MWYzOWFiYTMwM2UzZTYxMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2ViNzBkNzBlZjMwYjA3YmU3MzVmNDFlNjJjNzA3YjNiMmVlYzNjM2RjNzc1OTczNTI1YWQwNDU0YzYyOGE3NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWMwMDdmNmJkODhkMmY1OTdlNTA2NDY2MjkzZmUxN2Y3NWYxZDQ1YWU3ZWEyNmJiMmExZDBkNDhmOTg0MzFiNiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_782e2e6419a44804bfc6dd586b5876ac",
+      "statement": "Golden trace files in src/tb are ignored by Git unless added by force.",
+      "evidence": [
+        {
+          "resource": "repo://.gitignore#L30-L30",
+          "version": "repo-lines-v1:sha256:2b16c7853f17ae913cbba6404c6be43366c37e60b8c65754004ddb1ba36a52b3:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmIxNmM3ODUzZjE3YWU5MTNjYmJhNjQwNGM2YmU0MzM2NmMzN2U2MGI4YzY1NzU0MDA0ZGRiMWJhMzZhNTJiMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMmIxNmM3ODUzZjE3YWU5MTNjYmJhNjQwNGM2YmU0MzM2NmMzN2U2MGI4YzY1NzU0MDA0ZGRiMWJhMzZhNTJiMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTE2M2RjOTIwNjJmMWYxMWYyMTY0YzIwZGU4NjBkYWRmMzI1YWU1MzIxYmU2OTMyNmE1ZWUxZTg5NTBlNzg2MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYmZkOGY0ZTU1MjM3OWYzMzVmYWZjMzg0M2ZmOTVmYjI4NDVlNjVlZDZjNTYwZWY0NjAxNTA4YTIyYzYwZjE4MSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

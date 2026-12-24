@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "pages": {
+    "/docs/board.md": {
+      "pageVersion": "sha256:84763cca491b189019541ae7fe3f2bf6e0cebafe1995f04a14b2577828e248f6",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/chaos_characterization.md": {
+      "pageVersion": "sha256:22be536e97c8b73f9672b13f1b3e4ab4f9bffaea77924ba0cdce17e192fbaf3d",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/cv.md": {
+      "pageVersion": "sha256:f1f4945cd107c2a5a17f007e228e794672838d3c99c28abb675fae129893becd",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/derivation.md": {
+      "pageVersion": "sha256:4093fbfca3946b93c854ed9959c4a4fda6b401c42fc9fce20a905ed07fba934a",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/deviations.md": {
+      "pageVersion": "sha256:cfd20a0f240f7e3865f306f00087841e95b3c6fc75884a666673d1ce9ac1dc58",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/exciters.md": {
+      "pageVersion": "sha256:5b2727fd5c36d129102a3f001c215fc411a3e7b49e2b05e342c9375ea74dcd72",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/fixed_point_analysis.md": {
+      "pageVersion": "sha256:53da71aa78085fb5dfcb1bc209c5ce0b96aca70b4c8bff05ea0a586d3af44dd5",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/materials_stiffness.md": {
+      "pageVersion": "sha256:f25367ecc9203d79f7fc6f51f59e8f5c45033db5a0d9b25835459a19acb7b043",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/midi.md": {
+      "pageVersion": "sha256:ab54766aa0a5293f58b98a8c4837595bc44dd4761b0f12b5aa7276e3d3e601fb",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/panel.md": {
+      "pageVersion": "sha256:62e8c16d4823fa5360769f4a8219620faa042cdc3df1b3d3040f5998e9f33600",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/polyphony.md": {
+      "pageVersion": "sha256:620567951d99581ab507983a3d1b9a40780e37fc0be4ee2bcea791baec6d48f6",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/presets.md": {
+      "pageVersion": "sha256:4acb7b04936516828274e29319b631e0251d3bcbfbc1d72163ba0ba5735e7f2a",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/quickstart.md": {
+      "pageVersion": "sha256:7fae389908b9f9bfb90d46109b24ab363beef5de592a632e63b76a9fa8d30cad",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/resource_budget.md": {
+      "pageVersion": "sha256:2587b619418a0c9677faf1ef6ab25dc7cbe5536d0a24ff6da83245041a8fa9de",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/synth_top.md": {
+      "pageVersion": "sha256:3c7b5e68f3c4ca9702ab752a227cbc2f5110234d5733cec4f19bdfea23d3cc48",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/testing.md": {
+      "pageVersion": "sha256:f7288dff8b325da7984058ddf7908dd5f811de71fea6d8275b3aa899b98b1705",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/timing_budget.md": {
+      "pageVersion": "sha256:35d118b04affcaf02613077fc2e0b6b9263b9fafe35eaed04d9fba45b38d4730",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    },
+    "/docs/timing_closure.md": {
+      "pageVersion": "sha256:1d7ca04556259174fee6930f30988f907d93af97b729ff063c34f8e6ae3bb76c",
+      "completedBy": "claude-code",
+      "completedRunId": "ca642b6e-f8bc-44b8-83ce-b6642a534def",
+      "gitHead": "0c71c63c4da839b1e2741e99ade60e4fea6838d0",
+      "sourceFingerprint": "sha256:b8e1c4a15d994133803ae6e15d435cc5d133e905492a98263c4a57988b166f95"
+    }
+  }
+}

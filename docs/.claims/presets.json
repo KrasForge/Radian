@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4acb7b04936516828274e29319b631e0251d3bcbfbc1d72163ba0ba5735e7f2a",
+  "claims": [
+    {
+      "id": "claim_a5a58b1cc5c04ef2a67c7d26d74e53d5",
+      "statement": "The register file has 16 words, with stiffness, hardness, rim and strike controls in the upper bytes of registers 5 to 8.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/preset_bank.vhd#L9-L26",
+          "version": "repo-lines-v1:sha256:9238bf05735a043b20468cc91693fe36cb846e29efb2af39865fcb3a8bcb50d3:eyJzZWxlY3RlZExpbmVDb3VudCI6MTgsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImRmZGI4YWFkNTRlYzY2MDViZjk4YmZlMDQwZDBkNzAwYWUwOTdjYWZkMTdiNjZhN2VkNGFiN2YxODk1ZTQyMDQiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjRjYTdiNWY1MWQyMDA4Mjk2ODU3Y2M2ZWEwMTk5Y2I0NDQwMzkxYTExMzk5ZGNlZDY4NmY3YjZjZmM2YjA1YzAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjJmZTYzZTYzMzYyYmYxMmQyZTQ3OGQzNWZlMTQwYmMzZGMzNjNlMmRiZDhjMzc4YmQyOGIwYmMzYmIzNzVjMzciLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImZiNmZlZjY0ZTNjYTQ0ZTE1ZWFhNzJkY2JlMjYxNmU2ZDgwNmU2NjMwOTVkMGViMDBlM2E3OTNkNTc2ZGM2MjcifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_08090a75aa554ca49a55e74076be5d39",
+      "statement": "There are three factory presets and, by default, four user slots.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/preset_bank.vhd#L58-L58",
+          "version": "repo-lines-v1:sha256:e3d803f24dc57e1b52436dc9c9864bbf2806b3d98cb5f0c88ee65b80d97ff479:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTNkODAzZjI0ZGM1N2UxYjUyNDM2ZGM5Yzk4NjRiYmYyODA2YjNkOThjYjVmMGM4OGVlNjViODBkOTdmZjQ3OSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTNkODAzZjI0ZGM1N2UxYjUyNDM2ZGM5Yzk4NjRiYmYyODA2YjNkOThjYjVmMGM4OGVlNjViODBkOTdmZjQ3OSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWI4MGY4ZDlhNTI4YTc2ZWE2MzMzYmU5ZGY2ODdkYzdhOWFlYWJhOGZlNzdmZWQ3Mjk2MDAxNjE1NTAwY2I0OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGM1MTAzOTYwMGU3YTI3MzEzNzZkNjE5NmU5Njk0OWJlNjA3NmE2NTI5NzliY2NmZjhhZmRlYzNhMTdlMTdhYSJ9"
+        },
+        {
+          "resource": "repo://src/rtl/preset_bank.vhd#L92-L92",
+          "version": "repo-lines-v1:sha256:e512600cb6788f20301ba655fef713d113f482817cf6a6259ad26f285aec6ab0:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTUxMjYwMGNiNjc4OGYyMDMwMWJhNjU1ZmVmNzEzZDExM2Y0ODI4MTdjZjZhNjI1OWFkMjZmMjg1YWVjNmFiMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTUxMjYwMGNiNjc4OGYyMDMwMWJhNjU1ZmVmNzEzZDExM2Y0ODI4MTdjZjZhNjI1OWFkMjZmMjg1YWVjNmFiMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZjg0NjQ2OWZhNzUxYjQwYjZiMTk5NzA1ZTE1ZjAxMWI1OTEwOTJhOTIxYTI2MWJlNjY2ODY0YjBmOWI0MTY1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODllY2MzZWMwNGZkMWQ4OTM2MDEwNDM0MzRiNzBiNWRhN2Y0NmZlOWUxY2I2YTc2MDM0OTJkZmFjMjQ2MTZmNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d74908635cdc4f908117b35b5f37e91e",
+      "statement": "A reset overwrites the live registers and all user presets with the default.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/preset_bank.vhd#L212-L213",
+          "version": "repo-lines-v1:sha256:abbf63e01b1ed42f86c5636bb621761ea3eab31595573b9822dcdc93244123b4:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTgzMjRiMTU4Y2M2YTI0ZTlhODI5OTRmMmIzNjFjOTVkOGUwMDZlMzM0NmY1MDA3ZDNlYzFiNTA4MTBkMGNlOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZmMwYmVjMTMyNGZmM2YzYjBmMzhlNmQzN2I2NzczY2NjNWMwNWRmMTJlYzk5ZDExOWNlYmY4OWEyODRmZmY5NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTFmMTk1ZDk2ODkyZTBmODMyOTk5MmM1M2U1MzBjNGE2MTkxMmZlNWE2MGJhMzYwNDhhZGE5NzE2ZjEyMDQ5ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDgxZGM3YmE2Mzk1MTdlYTg2Y2NhNDA1YmE0ZTY0OTYxZWI4MWU1MzVjNDRkNWMwZGJlZGVjMmMxOGRhYjlhYSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bde20402d9974de8bb14a3be53177156",
+      "statement": "Recall has priority over a register write, and saves to factory slots are ignored.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/preset_bank.vhd#L218-L232",
+          "version": "repo-lines-v1:sha256:ff7e3fb6cd385e32da6823d899a9e86902cace0790b5faf684da5231ce59f741:eyJzZWxlY3RlZExpbmVDb3VudCI6MTUsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjQ3ZGNkM2UwMTI3NjBiYjg0NGIwMDA1YTUzMWRlN2QyZDE2Y2NlODhkMjg3MTM2ZWY1MDM1Y2RkNzA0ZjU4YzEiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImU1NTY0YzgwMGZhYTE2Yzk4ODhkNzU2MWUzNmZiNmM2Mzk5M2U3NjRjOTlhNWM5NDk2MjUxYWRiYTNjOGRlYTgiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjFiZGI3MjA1NmMzNDc0MzY3N2MyZWE4MGExYzc2MTBiOTlmNGRlM2E0Y2ZlOGE3YjZmNzlmZTcxMmNkN2ZhZjMiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjJmNjc2YzMwZTI0YzQwMWQ4MDdiYjdiNzk5MWRmNzk5OTQ4NWM0MDY5MmIxYTIzMjY0ZjYyMjA1ZjIyYjQyZDIifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_845f8dc3678b4f17a00aa11757f0d336",
+      "statement": "The musical factory presets use damping 18, 2 and 5.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/preset_bank.vhd#L137-L137",
+          "version": "repo-lines-v1:sha256:1e6c7c15d4a8d9ae5f90ab7715a919b15c1118458a5c82dedf38ab231a970e04:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMWU2YzdjMTVkNGE4ZDlhZTVmOTBhYjc3MTVhOTE5YjE1YzExMTg0NThhNWM4MmRlZGYzOGFiMjMxYTk3MGUwNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWU2YzdjMTVkNGE4ZDlhZTVmOTBhYjc3MTVhOTE5YjE1YzExMTg0NThhNWM4MmRlZGYzOGFiMjMxYTk3MGUwNCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTM1YWVhMjZmOGM0MmQ1M2ExY2ExZTViNTUxYThlMzI0MzA2OGY0NmY5ZjlkMzc3MTlmMDk0ZjA1ZTJhOGUzYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTdkNDU0NGExYjQ3YTI5MDA5M2Y5NGU5NjNlNTZlNGExZmUzZGI2MTFhNWUwNWE4ZmZlYjA2Mzg0ZjI4YjUzOCJ9"
+        },
+        {
+          "resource": "repo://src/rtl/preset_bank.vhd#L143-L143",
+          "version": "repo-lines-v1:sha256:cfc3f4ff38bf12fe1eb45ca23dedb9ddf39d4713fb47e80869ef341a4e45e602:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiY2ZjM2Y0ZmYzOGJmMTJmZTFlYjQ1Y2EyM2RlZGI5ZGRmMzlkNDcxM2ZiNDdlODA4NjllZjM0MWE0ZTQ1ZTYwMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2ZjM2Y0ZmYzOGJmMTJmZTFlYjQ1Y2EyM2RlZGI5ZGRmMzlkNDcxM2ZiNDdlODA4NjllZjM0MWE0ZTQ1ZTYwMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmQwOTU4NTJlOThlMjQ0MmZhNjE3YjBiOWRhMzk2OGYyNDEzOTA2NTgxMjY0YWVkNWM1OGY0NTUwM2Q0MGJlNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMGEwYTI5ZDg5ODU5MzU5MjYyNDY5MzFiMzg0ZDM1MDJjYTY0N2NjOWZkMDQyMGM1ZWE1OGQ5M2M4MzNlNzM0NSJ9"
+        },
+        {
+          "resource": "repo://src/rtl/preset_bank.vhd#L153-L154",
+          "version": "repo-lines-v1:sha256:87d27bd2169ac774be1c8c387fc298f9db7b04e877775f33579e1b462a556d31:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMGQ3OWY2OTZlNGQ4Nzg3YWMyMTAwZGMxMmYxZjllNWZiNjUwYWVhYjBhM2Q5MDk0NzhmYzU0ZDFhOWNmNDM5ZCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOWExYTZiZGQ1NDI0OGIyYzYyMWU2ZmQzNmFmZWU5MGVmZDc3YjhlM2MxYmU2NzJhMGFmNjA0MTY0OGIyMWY5NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZGUzNWExNjMzOTliOTljNjRhYjczMTM2NmUwOWViOTE0NTJhYzk4Y2JjMzU5YmYyZGU0MzllMThjMmNjY2IzNCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZDVhNjg2MDFkMzYxZWY2NThmOTM1NDE3MDVjZmM4Mzc1YmZhYWUyNzFmNmZkZmUyNWYwYTE4OTQwNzcxNTc4MSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

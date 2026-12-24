@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:84763cca491b189019541ae7fe3f2bf6e0cebafe1995f04a14b2577828e248f6",
+  "claims": [
+    {
+      "id": "claim_eef8ab5af11c44289c620dc588a2359d",
+      "statement": "The repaired native KiCad boards are authoritative, and the legacy generators must only run in a separate copy.",
+      "evidence": [
+        {
+          "resource": "repo://hardware/CURRENT_DESIGN.md#L3-L8",
+          "version": "repo-lines-v1:sha256:9e47b1065054cf7637fd15ba498ac455f1c5dbbf48837bde28fd80f130107a23:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTc0ODBkZGNmYTE2MTM4NmE1NTk5ZGEzZmQxZjQwNDFlMzcwZmEyZTliZTBmNjEzNDQzOTNiNzNmM2I0YzA0MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZTY0YzM1ZGMyNzE5ZWUxNmMzZjI3NDU1YjA1ZDc1ZTgwNTJjMjVlNGJmODk2NzJlMWI2MjYwYjI1MzRlZGI3NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2M0MGU0MTAwZmE0ZWVjNDFkMzlkODU1ODc0YTEwYWQyMWI4Nzk0Mzk0NTA4ZjUyZTcwZjBjZjhiZjU0ZmFiOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzZkZmQzMDk5MTFmMWQ0Y2MzYmZhMGZhNmQxNzRjODVmYzkwNDczYjEyNmZlMjFhOTUwMDM3MzNhMzA2MDkwMiJ9"
+        },
+        {
+          "resource": "repo://hardware/GUARDED_GENERATORS.json#L2-L2",
+          "version": "repo-lines-v1:sha256:a57a5a2a65506d603e3fe524766459294087a965f869b7874ec0e0af1069cc87:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU3YTVhMmE2NTUwNmQ2MDNlM2ZlNTI0NzY2NDU5Mjk0MDg3YTk2NWY4NjliNzg3NGVjMGUwYWYxMDY5Y2M4NyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTU3YTVhMmE2NTUwNmQ2MDNlM2ZlNTI0NzY2NDU5Mjk0MDg3YTk2NWY4NjliNzg3NGVjMGUwYWYxMDY5Y2M4NyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjEsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTZmYjA4ZmRhMWFjYjk1N2I2MTE2YmQzNzgxMWExZmU0MWEwMTYxMWMwNjMxZWRiZjc4NmQ2ODg5YTI3YTU1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDEyNzQwMjk1M2EwOTJjMDI4NTMyNTBmMGI4YWMxZTEzYTVhYWJjNTE4MjA5YzVhZjM1OTdmMWE3MDg5MWZkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_d4417e839ee442dea57ba1292163ac8c",
+      "statement": "refresh_outputs.py stops if the design rule check reports any violation, unconnected item or schematic mismatch.",
+      "evidence": [
+        {
+          "resource": "repo://hardware/refresh_outputs.py#L23-L23",
+          "version": "repo-lines-v1:sha256:10ebbc878d11594598f0b8ebbbebdba8b8506d2c017a2069521a36f0e5867d62:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMTBlYmJjODc4ZDExNTk0NTk4ZjBiOGViYmJlYmRiYThiODUwNmQyYzAxN2EyMDY5NTIxYTM2ZjBlNTg2N2Q2MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTBlYmJjODc4ZDExNTk0NTk4ZjBiOGViYmJlYmRiYThiODUwNmQyYzAxN2EyMDY5NTIxYTM2ZjBlNTg2N2Q2MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGEzZTdhMWI3MmY4YmMyNmJiMWQzMjVlZDYxMmU4ODFjOWFjMTViY2RlYzllZmE0YjVkMDdlYzU5YzkwZDI0NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNDk4NDJjZDdlYWU0OTY4YzAzOGIzOGEzMWY3MTlmNzQ2ZDVhYmRkYTczYTgwMjNiODg4OTIxNDVkZDFjODliNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_86b7efeee65e4acca91d6c2f01bbadc9",
+      "statement": "The ADC block scans six pots, pitch CV and mod CV.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/adc_mcp3208.vhd#L9-L11",
+          "version": "repo-lines-v1:sha256:e207f19e6ec2dcebedb1e46a930f09295baa9be086f9ded81c4ca05fcbde3bd1:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTQxNzZmNGUwMjQzMTc1NDcxZjgyODFhMjFiOGExMWExZjcxNTZkNTlkOWI2ZmIxODM2NDAzMmMxYjQwZGIxYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNzA1MWNiY2Y3NTc4NmYxZmM3N2Y1MjA1YTVkZmI3ODUzOTUxOGMzNWYyMWIzZGVmZGM5MGMxMGFkMDVkMWVkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMTViNWI5NTAwNzcxN2JhYjBkMTNlYzMyYjMwMjk2OTExOGUwYWFiNDRhZGY2ZDg0MWU1MTBkNjQ0YjM2MmEwOSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjQ5ZGRjZDg5YjlhZWZlYmRiZjg2YmJiZGUwOWIyM2FiZGMyYzU3YTIwYjRhZmYxZDc4ZWZjYjljYzNiMWM3MyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_80077b3e6e6440afb418f2304a09a025",
+      "statement": "The Arty wrapper instantiates the panel controller and the synth, for the Arty's 100 MHz clock.",
+      "evidence": [
+        {
+          "resource": "repo://syn/vivado/arty_synth.vhd#L142-L143",
+          "version": "repo-lines-v1:sha256:5b5bfc6f1e9d400b117b64284c00cbf6b2e3d17358ff40335e3080d54b6799eb:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTVhYjI0M2E4ZGQ0MGJiMjZkYmE5NWU0NTJiOWRlMmMxZGUyMDBlNTdmMjg2MWMxZjc0Y2U5Y2Q3NTMyZTVlNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2I4YjQyMjVlY2NkMTMwMzE2NWY1OWE5Nzc4NjU1YzM1NGJhYjM5YzcyMTc5YTM2OWUyN2E1OTYzZGJmN2EzYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWU4ZmZmMjhkNzdiY2Q2YzdiMzBiNjY3MGNiNTI2YjU0MGJlYmM5ODU0NTc4YmJhOWEyNjc2MTYwMTQ5Mzk3MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzM2ZjYxYWQxNDhkYTI5OWQzZjJiYmZjZmFhMGM2NzgxNzdhYWExODcxOWVjYzRmMDZjMjFiMzBmYmI2NmFmOCJ9"
+        },
+        {
+          "resource": "repo://syn/vivado/arty_synth.vhd#L156-L160",
+          "version": "repo-lines-v1:sha256:7dd7edb1253d6cf088e7a958301d93715c9562fe1b56655e31fd6089976b5f17:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2EzNDRmNDZlOWY4Yjg3NzAzOThmYTRjZWE3NjUxZWI2MzQ0MmE2OGNmNzI4MWY3M2YxMTJmZGRjMWY5YzdlZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2MxNGQ0NDVkNTFlMDczMjNiNGI4MTYxMWFmMmRkZjc1NTY3NzBkZDJkNjk1YTJjNzBjZmJmOTFiOTNmYTNiMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMWJhMjJiNjU2YjE3NjQyYjk3Y2NiNjIzMjg5ZDAwYjE3MzFkNzhhYTFkMWEzYWY0NzU0NTc2NDdiODZkYzJjYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOTcwZTk2MzI4NzgzMmQxYjA0OTg5ODU0NzU3YWY3NDEwOTllNTY4NmU5MGZlYzA4MGE4Y2I3ODQ1Njg4MzQ1NiJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:62e8c16d4823fa5360769f4a8219620faa042cdc3df1b3d3040f5998e9f33600",
+  "claims": [
+    {
+      "id": "claim_c2a756a2b2e54599aaad0c16a17b626a",
+      "statement": "After reset, preset recall, and mode or page changes, a pot must cross the stored value before it can write.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/panel_ctrl.vhd#L9-L11",
+          "version": "repo-lines-v1:sha256:1c1914ec98c16d972046156e7080ce84f72efba3f4990c14c844ec3370eaa7d4:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDEyNzMzODk0NTE3NzlmMjc1MTU4YmVlZmE2M2JjMTJkZjQ2ODgzOGRkZjY1MWUwOTI2NTU2ZmQ2NTAwNTExNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjcxYjc4ZmQxOWQ2NGZlZWEzMGNhYmIwMjAyMDA1NTEyOGQzZjZjMWY4ZmZhNmU4ODc0MDAxNTIzZGI1NjA1YiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMzZlNWIzMTI3NjRkNTM2OTdhZThmYmNmNzljODdhZTNjZmY5NjM4MzJhYmNkOGZiODM3YmI2ZmNkNzNlYjg4MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzg2OGQ4MDk2ZTUzYjlmNmFjZjE1YTA3ZDU5YTAwM2VkOGZjZDgwOTA2MmI0ODUyYjE1ZmUyOTcyNmY5MDZlZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b405c8556a9f400b8e4842b030cf16d4",
+      "statement": "PLAY maps the six pots to tension, decay, chaos, drive, delay and reverb; edit page 0 to anisotropy, rim, strike size, strike X, strike Y and character.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/panel_ctrl.vhd#L4-L7",
+          "version": "repo-lines-v1:sha256:478ab15421dfa3765817065c166e38874bb3dee6101ec5fc22cad9cfbd5a6a1a:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMmY4YTcxMDBhODNiOTExYTc0MmVmYmVmMzVhMGMwNmM5YWFkMWRlNWJiOTM0NTU3ZTg5OWZhZDA5NTU5YzQ3NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGVhN2IwYWEwZDBlYzYxODRiYTFkZjZmM2RmNGI5YmFjZDJlMWFkNTFjNDcwYzc0MjJlODJjZDIzZjU2MWJjMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDY4NGRkZjI5OTM1NDAzOTVhZmQ0MzFjMDliM2Y0YjJkMzY1YjliM2E1YmNkYThkMjVlZDAxMDZkZjhmN2U1ZCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYjZmOGFlOGI2ZGM0NGMxYmMwZDdkMTRlYWUzNzNiM2RkZDQ0MzY5NWY4YTM2YTk4ZTAxZDhmOTNlZmIwZDhmMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_49068116cf38476e8ed3f6c6143aab51",
+      "statement": "The default long press is 50 million clocks.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/panel_ctrl.vhd#L26-L26",
+          "version": "repo-lines-v1:sha256:7bf699a813359efb6ba07624e0f92879e65c3224b00a26e185851b6cb1c41952:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiN2JmNjk5YTgxMzM1OWVmYjZiYTA3NjI0ZTBmOTI4NzllNjVjMzIyNGIwMGEyNmUxODU4NTFiNmNiMWM0MTk1MiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiN2JmNjk5YTgxMzM1OWVmYjZiYTA3NjI0ZTBmOTI4NzllNjVjMzIyNGIwMGEyNmUxODU4NTFiNmNiMWM0MTk1MiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOGNlNTBiY2I0OGI2MTA2N2FmYzQxNDY2NmQ5MjU5ZTI0YzkxN2QwNTA5NjBhMDJmNzljNTIwOTMwNTk2MzRlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDRjYzRkYzQwMzA1YjhjM2Q0NTZmNDZiMzVhMzIyY2MzZGVkMWI2MjBiMTRlMzJkZDdiYTM5MWJlNGZlZTg1ZCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8aac910baa4449e98dcc62fc807163d3",
+      "statement": "On the Arty wrapper the LEDs show active voices in PLAY and the page in EDIT.",
+      "evidence": [
+        {
+          "resource": "repo://syn/vivado/arty_synth.vhd#L171-L177",
+          "version": "repo-lines-v1:sha256:e7f38a5fd019e05b5cab3adf2717a6f75f23956b89d479d85923374fa0556116:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDY4NDI1NzZiOWQ1OTIwYjU4NzVlODkzZTFkYzg0NDg1OWQxMGYxOTYxZjJmOTAyMzBkZjJmZjJkYzI4MjgxMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiY2JlNTYwODIyYzhjMjUzMDg4NWMyYzYwNzljNWU1NTdmZjExNmEzZjQ4ZmJhMDk0ODc4NTYyOTI2ZDE4N2NmYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNDBhODhkYzg1NTcwY2U1ZWI5NzhjZmE4NDNmZjM1ZTA2OGY2NjdkNjIzZTUzOWExMTA0ZWQxYWJkNGU4YjljZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjIsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZjNlZDQ5YjIwZGU2NTM1MjQyMzgyODZiMzU2NzNhNzZhZmRjOWQ0Zjg2M2I0OTY2MTNiMGZmZDg3N2E4NWM4NyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}
