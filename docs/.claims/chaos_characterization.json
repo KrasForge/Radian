@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:22be536e97c8b73f9672b13f1b3e4ab4f9bffaea77924ba0cdce17e192fbaf3d",
+  "claims": [
+    {
+      "id": "claim_15491a1c83c940bf9d7bf8e059e261da",
+      "statement": "The instrument limits the sum of preset chaos and front-end chaos to 0.4 and scales it with the tuned pitch coefficient.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/synth_top.vhd#L298-L299",
+          "version": "repo-lines-v1:sha256:1bd8c4aa2d0616335188d6bf52be3d2811c4006fd124c265b512bd8db4d4088e:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODk0MTczYjY4ZGZiOTVmZmM0NDhmMmQwNjZkMGFjOGM0NWQwZjY1ODhhNDFiNjE1Y2NlNjM2YjQ1NWZkZWUxMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMWUwMDEyOTE4NDJjZGQ4YzhmNWRkOWVmNzAyMGUwOWQ5YzBjMTRhMzRjYjIwNjg1NWJhMGU1ZTk0NGIxMmE4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzI2MTJkYmJjOWFhM2JmOTVmZTJjYzVhNjI4OTcyZmY1MjAwMWYzNWNhMTRmNzU1YmY5YjI0ODEyMGZmMDkyMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMThjNzJjYjBmZjY4NTQxZGNiNDJiNzhjZmJlYjljMTU4MTI0NTZkOTlmYjQ0M2NiNjQ1NzFhYmY4MDM3ZWVhYiJ9"
+        },
+        {
+          "resource": "repo://src/rtl/synth_top.vhd#L301-L303",
+          "version": "repo-lines-v1:sha256:269ad18c55838522555ea3845b7b45a759946382079a7a87372031add4267d3d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTIzZGRlMjEyNDZhY2EyOTg5MWExNTlkMzRhODlhNWVlZmNhMTU2ZTNjN2QxYWNjNmQ1NWJiNWNmMzQwNGJkMSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiODMzYWI5Y2U0MDc5ZWY1YzY0ZTlkMzQ1MDY2YzYwZWNmZGQ1ZTcxZTU1MGU3NTFhZWIzNTgwZWFlOTk1NDdlNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZDViZTY5MDE0YzYzZDBmM2EwZmQ3OGUwYjFiNTBlMGE3MGRiODhlODE0ZjUwYWE0NWUzYjY4OTEzMWI2MzBmYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDE2NDdlNWU4NDExNzY2NjZmODgwNjNlMjIzNjMxMTQ1OTA3NjE1ODlkNjhlNzNiZGE1YjQ2MTE5NWI5YjIxYyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_821b2a2692274796aaee19ea8bd6aab7",
+      "statement": "mesh_resonator advances the mesh OS steps per audio frame and outputs the average of the pickups.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/mesh_resonator.vhd#L11-L16",
+          "version": "repo-lines-v1:sha256:23f12fe3b80284350e7f31f164258de429956dcd8eb15f8240258a37cf347933:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMDgwNmFiNGMxMTM0NjRiOGRkMDRlODdmYWU3ODg1MTJiYmRlMjM4MjVmZGVhMDQxZjM3OWU2ZThhOWFjZTZjNCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY1MmY0N2NmNDcxNzY2YzNiZTExNzAyODQwNGU4NjBjNTE2NTFmOGYzYTIwMDViMjU3ZjgwODRhYTIyNzViYiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiY2ZjMzllZWNiODAxNTY5MzU4MDc4OWU2YmUwMGE4ZGU1NDBkZGE4YmVmNTYxZjY1MzA0MDZhNTMzNWU5NGY2MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzlkNmEyMzJlMzc5NjMwYWJjMTc2YmNhYmJlYjMyNTdjZWRmZDhmNzU5NWQyYjcxMDM1NzcwOWNiNmE1NGU3ZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

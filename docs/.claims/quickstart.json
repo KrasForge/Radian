@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:7fae389908b9f9bfb90d46109b24ab363beef5de592a632e63b76a9fa8d30cad",
+  "claims": [
+    {
+      "id": "claim_5c15e7479a5540b2ab424e274348c10f",
+      "statement": "The simulation Makefile finds every *_tb.vhd file, builds and runs each one, and stops at the first failure.",
+      "evidence": [
+        {
+          "resource": "repo://sim/Makefile#L17-L17",
+          "version": "repo-lines-v1:sha256:342827617879610801075c8b183d81f5cde7f25d9aa5d6691f39aba303e3e612:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQyODI3NjE3ODc5NjEwODAxMDc1YzhiMTgzZDgxZjVjZGU3ZjI1ZDlhYTVkNjY5MWYzOWFiYTMwM2UzZTYxMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQyODI3NjE3ODc5NjEwODAxMDc1YzhiMTgzZDgxZjVjZGU3ZjI1ZDlhYTVkNjY5MWYzOWFiYTMwM2UzZTYxMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2ViNzBkNzBlZjMwYjA3YmU3MzVmNDFlNjJjNzA3YjNiMmVlYzNjM2RjNzc1OTczNTI1YWQwNDU0YzYyOGE3NiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNWMwMDdmNmJkODhkMmY1OTdlNTA2NDY2MjkzZmUxN2Y3NWYxZDQ1YWU3ZWEyNmJiMmExZDBkNDhmOTg0MzFiNiJ9"
+        },
+        {
+          "resource": "repo://sim/Makefile#L34-L39",
+          "version": "repo-lines-v1:sha256:15facbcc37d2c98809432d65ef6530c716278f97cfd7378538a8bd04afd9e9ba:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDAwMzkwMmFjMWRhNWNmZmM4MTY2MWFkYjAyODFiYzczNWYyZWE0MjRjNWYyOWQxODEwNzY3YWNkMjAwOWVlMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZGJiYTVkYTZiYjlkYWIwODJmYjFiMWY0OGM3ZmY2ODIwZmNjY2EwOThiZTQ4YjkwYzUxYjViOTBiNGRlMDE2OCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDFlNWQyNzg4MjRlNjNmODA1ZjQ1NGNjMjAxYTI4MzNjYjQzNWMwNjZiNWQzZGIxMTM0NmMyM2Y1NmE3ODY5YSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTE1Njg3NWJiZWQzZGVlYzI1Yzc0ZTIwZTU4MzhjOWM2N2ViZDMxNjBhN2IyN2VjYWNiMTVhOWI0MzVjYjcxOCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a8c887bafd5249808cb3b3160ed7c374",
+      "statement": "CI installs GHDL and runs make -C sim on pushes and pull requests.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/ghdl-ci.yml#L13-L19",
+          "version": "repo-lines-v1:sha256:1728d5f394df52d53377ee998719f0c0ecda7c656f6424525088f77b96a52b38:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWRkODBiYTIyMjFlOTUzN2Y3ZjY2YWMxMWViYThlYzc0MmFkY2E4ZGQ3M2RiMWQ4MGFjYWI3OWJhZThkZGNiOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiM2RhZDM2YTU1ZjIzYTJmYmQzM2MwOTFlYTc1ZDg3ZjBmNTg1MTM4NTNkODJiNTJlNGQyMWI5MzYyYjhhM2FhOSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYWY3N2U4ODYyZWMxZDQzNjk0MjZmY2FmYWQ5MTBhOGM5MDQ0MTAxMDQzZmE1MmZhNjQ2MWY3NWJmY2RmMDlkYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        },
+        {
+          "resource": "repo://.github/workflows/ghdl-ci.yml#L3-L5",
+          "version": "repo-lines-v1:sha256:54fa7e83c7a7ed4bbf17eb07751e596564246e8492d5d1780c0a066986107563:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZTk2ZGM0ODE0OWY1YTgzZDFlZDZkYmIzOWJiYzdlMmI5MDJhYTNkMzRkNmJkNWFlNGIyOTFiNjhkZjBjYTc5YSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNjBhODYxMTcyZTY0ZGVmN2E1NTAxN2ZlZDc5YzgyMTY4YzA2ZTc5ZGM2ZWE0YjQ4NWIwZmQ3ZjU3MDFjZDE1MCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjIsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTQ3ZmM5NjBlZWE5NWVmYzc0MzA0YTc0Y2Q4MmJmOGM2MTYzNDI1Njc1YTYwYTBiNzFjYmVkZmYzM2YyZjQ0OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDExN2U5MDhlZGI1NWM2ZjA3YTUzNDE0NGMyM2I2OTk0N2I2YTdjYzQwNmFiNDVlMTJiNTgyYTM5ZjhiYjg5NCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

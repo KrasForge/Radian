@@ -1,130 +1,74 @@
-# Discretisation derivation: continuous PDE → explicit update
-
-This note derives the explicit finite-difference update used by the reference
-model and the RTL, starting from the continuous lossy 2D wave equation
-(README §1). The result is implemented in
-[`model/Mesh2D.m`](../model/Mesh2D.m) (`step`) and exercised by
-[`model/fdtd_ref.m`](../model/fdtd_ref.m).
-
+---
+type: concept
+title: "The equation and its stability"
+description: "How the wave equation becomes one update per node, and why the clamp at 0.451 keeps it stable."
+tags: ["physics", "fdtd", "stability", "cfl"]
+verified:
+  - by: openwiki/0.11.0
+    at: 2026-12-24T00:25:54.175Z
+sources:
+  - id: openwiki-source-21c15669e135711329baddfc
+    resource: repo://src/rtl/fdtd_pkg.vhd
+  - id: openwiki-source-a101d44e659adbbf8f4d8886
+    resource: repo://src/rtl/node_element.vhd
+  - id: openwiki-source-f7782ceacfb46c9058e54a43
+    resource: repo://src/rtl/poly_voices.vhd
+generated: { by: "claude-code", at: "2026-12-24T00:25:54.175Z" }
 ---
 
-## 1. Continuous equation
+# The equation and its stability
 
-The transverse displacement `u(x, y, t)` of the surface obeys a lossy 2D wave
-equation:
+## From the surface to one node
 
-$$\frac{\partial^2 u}{\partial t^2}
-  = c^2\left(\frac{\partial^2 u}{\partial x^2}
-           + \frac{\partial^2 u}{\partial y^2}\right)
-  - 2\sigma\frac{\partial u}{\partial t}$$
+A damped membrane follows
 
-* `c` — wave propagation speed (sets pitch / tension)
-* `sigma` — frequency-independent damping (sets decay time)
+$$\frac{\partial^2 u}{\partial t^2} = c^2 \nabla^2 u - 2\sigma \frac{\partial u}{\partial t}$$
 
----
+where $u$ is the displacement, $c$ the wave speed and $\sigma$ the damping. Replace the derivatives by differences, with
+time step $k$ and grid distance $h$, and solve for the next value:
 
-## 2. Finite-difference operators
+$$u^{n+1} = a_0\left[\,2u^n - s\,u^{n-1} + \gamma^2\,(u_N + u_S + u_E + u_W - 4u^n)\right]$$
 
-On a uniform grid with spacing `h` and time step `k = 1/f_s`, write
-`u_{i,j}^n ≈ u(ih, jh, nk)` and replace each derivative by a centred difference.
-
-**Second time derivative** (centred, 3-point):
-
-$$\frac{\partial^2 u}{\partial t^2}\bigg|_{i,j}^{n}
-  \approx \frac{u_{i,j}^{n+1} - 2u_{i,j}^{n} + u_{i,j}^{n-1}}{k^2}$$
-
-**First time derivative** (centred, for the damping term — this choice is what
-keeps the scheme explicit *and* second-order accurate in time):
-
-$$\frac{\partial u}{\partial t}\bigg|_{i,j}^{n}
-  \approx \frac{u_{i,j}^{n+1} - u_{i,j}^{n-1}}{2k}$$
-
-**Spatial Laplacian** (5-point stencil):
-
-$$\nabla^2 u\big|_{i,j}^{n}
-  \approx \frac{1}{h^2}\big(u_{i+1,j}^{n} + u_{i-1,j}^{n}
-                          + u_{i,j+1}^{n} + u_{i,j-1}^{n}
-                          - 4u_{i,j}^{n}\big)
-  \equiv \frac{L_{i,j}^{n}}{h^2}$$
-
-where `L` is the integer-coefficient stencil
-
-$$L_{i,j}^{n} = u_{i+1,j}^{n} + u_{i-1,j}^{n}
-             + u_{i,j+1}^{n} + u_{i,j-1}^{n} - 4u_{i,j}^{n}.$$
-
----
-
-## 3. Substitution and solving for `u^{n+1}`
-
-Insert the three operators into the PDE:
-
-$$\frac{u_{i,j}^{n+1} - 2u_{i,j}^{n} + u_{i,j}^{n-1}}{k^2}
-  = \frac{c^2}{h^2} L_{i,j}^{n}
-  - 2\sigma\,\frac{u_{i,j}^{n+1} - u_{i,j}^{n-1}}{2k}.$$
-
-Multiply through by `k²` and introduce the **Courant number** `gamma = ck/h`
-(so `gamma^2 = c^2 k^2 / h^2`):
-
-$$u_{i,j}^{n+1} - 2u_{i,j}^{n} + u_{i,j}^{n-1}
-  = \gamma^2 L_{i,j}^{n} - \sigma k\,(u_{i,j}^{n+1} - u_{i,j}^{n-1}).$$
-
-Collect the `u^{n+1}` terms on the left:
-
-$$(1 + \sigma k)\,u_{i,j}^{n+1}
-  = 2u_{i,j}^{n} - (1 - \sigma k)\,u_{i,j}^{n-1} + \gamma^2 L_{i,j}^{n}.$$
-
-Divide by `(1 + σk)` to get the **explicit update**:
-
-$$\boxed{\,u_{i,j}^{n+1}
-  = a_0\Big[\,2u_{i,j}^{n} - \mathrm{sigk1}\,u_{i,j}^{n-1}
-             + \gamma^2 L_{i,j}^{n}\Big]\,}$$
-
-with the two precomputed coefficients
-
-$$a_0 = \frac{1}{1 + \sigma k}, \qquad \mathrm{sigk1} = 1 - \sigma k.$$
-
-This matches README §1. Both coefficients are computed once on the control bus,
-so there is **no per-node division** (README §4).
-
----
-
-## 4. Mapping to the implementation
-
-| Symbol | Code (`Mesh2D.m`) | Notes |
+| Symbol | In the code | Meaning |
 | --- | --- | --- |
-| `gamma^2` | `obj.gamma2` | `(c*k/h)^2`; CFL-checked at construction |
-| `a0` | `obj.a0` | `1/(1+sigma*k)` |
-| `sigk1` | `obj.sigk1` | `1 - sigma*k` |
-| `L` | `lap` in `step()` | 5-point stencil via padded ghost cells |
-| `u^n`, `u^{n-1}` | `obj.u`, `obj.u1` | state registers |
+| $\gamma^2 = (ck/h)^2$ | `gamma2` | wave speed on the grid; sets the pitch |
+| $a_0 = 1/(1+\sigma k)$ | `a0` | damping |
+| $s = 1-\sigma k$ | `sigk1` | damping |
 
-Boundaries enter only through the ghost cells used to evaluate `L` at the edge:
+The coefficients are computed before the grid needs them, so no node has to divide.
 
-* **Fixed (Dirichlet, `u=0`)** — ghost cells are zero.
-* **Free (Neumann, `∂u/∂n=0`)** — ghost mirrors the first interior cell.
+The edge is **fixed** (outside the grid the value is zero) or **free** (the edge mirrors). A free edge lets the whole surface
+drift, so musical strikes on a free surface are balanced to avoid that.
 
-See [`Mesh2D.m`](../model/Mesh2D.m) `step()` for the exact ghost construction.
+## The non-linear part
 
----
+In a real gong, a hard strike stretches the metal and makes it stiffer. Radian does this per node and per step:
 
-## 5. Non-linear extension (chaos injection)
+$$\gamma^2_{local} = \mathrm{clamp}(\gamma^2 + \alpha u^2,\ 0,\ \gamma^2_{max})$$
 
-The engine makes the local stiffness amplitude-dependent (README §2):
+$\alpha$ is the [CHAOS](chaos_characterization.md) control. With $\alpha = 0$ the update is linear.
 
-$$\gamma_{i,j}^2 = \gamma_0^2 + \alpha\,(u_{i,j}^{n})^2,
-  \qquad
-  \gamma^2_{\text{local}} = \mathrm{clamp}(\gamma_0^2 + \alpha u^2,\,0,\,\gamma^2_{\max}).$$
+## Why there is a limit
 
-Only `gamma^2` in the boxed update becomes node- and time-local; the rest of the
-derivation is unchanged. The clamp `gamma2_max < 1/2` keeps the scheme inside
-the stable region derived in [`cfl_derivation.md`](cfl_derivation.md). The
-non-linear term is **not yet** in the reference model — see
-[`deviations.md`](deviations.md).
+Put a wave $\xi^n e^{i(\theta_x i + \theta_y j)}$ into the undamped scheme. It gives
 
----
+$$\xi^2 - (2 - 4\gamma^2 s)\,\xi + 1 = 0, \qquad s = \sin^2\tfrac{\theta_x}{2} + \sin^2\tfrac{\theta_y}{2} \in [0, 2]$$
 
-## References
+The two solutions stay on the unit circle only if $\gamma^2 s \le 1$. The worst wave is the checkerboard pattern with
+$s = 2$. So the scheme is stable only for
 
-* README §1 (Mathematical foundation), §2 (non-linear term), §4 (numerics).
-* Stability of this scheme: [`cfl_derivation.md`](cfl_derivation.md).
-* Fixed-point realisation: [`fixed_point_analysis.md`](fixed_point_analysis.md).
+$$\gamma^2 \le \tfrac12$$
+
+Above it, the checkerboard grows exponentially: the grid does not just sound bad, it diverges. Damping pulls the solutions
+inside the circle, so it never makes a stable grid unstable.
+
+`model/stability_study.m` found the same limit by trying: stable up to 0.501, divergent from 0.510.
+
+## Why the clamp is at 0.451
+
+$\alpha u^2$ pushes towards the limit exactly when the strike is loudest. The clamp sits 10 % below the measured limit.
+**Do not raise `gamma2_max` to 0.5 or more**: then the clamp no longer protects. A stiff surface needs a lower limit, which
+the hardware sets [by itself](materials_stiffness.md#stability).
+
+The clamp keeps the scheme stable. Clipping is a separate protection: a value that is too large
+[saturates](fixed_point_analysis.md) and does not wrap around.

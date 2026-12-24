@@ -1,89 +1,52 @@
-# Aliasing and chaos characterisation
-
-Characterises the non-linear regime (README §2): spectral content / THD, the
-aliasing floor vs oversampling, and the period-doubling route into chaos, all
-under the same Q1.23 saturating arithmetic as the RTL. Reproduce with:
-
-```sh
-octave-cli --eval "chaos_study"          # or run chaos_study in MATLAB
-```
-
-Script: [`model/chaos_study.m`](../model/chaos_study.m). Base parameters:
-`gamma0^2 = 0.09`, `gamma2_max = 0.451` (the CFL-safe clamp from issue #3).
-
+---
+type: concept
+title: "What CHAOS does"
+description: "The non-linear term in practice: brightness, the route into chaos, aliasing, and how the control is scaled."
+tags: ["physics", "chaos", "aliasing"]
+verified:
+  - by: openwiki/0.11.0
+    at: 2026-12-24T00:25:54.175Z
+sources:
+  - id: openwiki-source-5789aa30aa958b9d84bb3dba
+    resource: repo://src/rtl/mesh_resonator.vhd
+  - id: openwiki-source-4ef210056bbe0404d0c1afed
+    resource: repo://src/rtl/synth_top.vhd
+generated: { by: "claude-code", at: "2026-12-24T00:25:54.175Z" }
 ---
 
-## 1. THD vs alpha and drive amplitude
+# What CHAOS does
 
-THD of a period-1 driven node (the squaring non-linearity makes harmonics):
+CHAOS sets $\alpha$ in $\gamma^2 + \alpha u^2$: a strongly bent spot becomes stiffer. This creates new overtones. Loudness
+matters as much as the control, because of the square.
 
-| drive amp \ alpha | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 |
-| --- | --- | --- | --- | --- | --- |
-| 0.2 | 1.9% | 2.3% | 2.6% | 2.8% | 3.0% |
-| 0.4 | 2.8% | 3.5% | 4.0% | 4.3% | 4.7% |
-| 0.6 | 3.9% | 4.5% | 5.2% | 5.7% | 18.2% |
+## From bright to chaotic
 
-THD grows smoothly with both `alpha` and drive amplitude, then jumps once the
-combination enters the bifurcation band (broadband content, last cell). The
-mallet level is as important as `alpha` for brightness.
+`model/chaos_study.m` drives one node and raises $\alpha$ (drive 0.7):
 
----
-
-## 2. Aliasing floor vs oversampling
-
-Spectral SNR of the decimated output against a 16x ground truth (9x9 mesh,
-non-linear, hard centred strike):
-
-| OS | SNR vs 16x |
+| $\alpha$ | Behaviour |
 | --- | --- |
-| 1x | -8.7 dB |
-| 2x | -5.0 dB |
-| 4x | +0.3 dB |
-| 8x | +10.0 dB |
+| below 0.2 | almost linear, clean |
+| 0.2 to 0.5 | brighter |
+| 0.55 to 0.9 | period doubling and chaos |
+| above 0.9 | regular again, because the clamp removes the effect |
 
-Each doubling of the oversampling factor cuts the aliasing floor by several dB.
-See also `docs/oversampling.md` (issue #15) for the decimation path itself.
+In the whole range the output stayed bounded. The reason is the [clamp](derivation.md#why-the-clamp-is-at-0451) together
+with saturating arithmetic.
 
----
+These are raw values of the study. In the instrument, `synth_top` adds the preset and the mod CV, limits the sum to 0.4 and
+scales it with the pitch, so that the effect stays useful for low and high notes. MIDI velocity does not change CHAOS.
 
-## 3. Period-doubling / route to chaos
+## Aliasing
 
-Driven-node bifurcation via a stroboscopic Poincare section (sample once per
-drive period, `T = 10`, drive `0.7`), sweeping `alpha`:
+Squaring makes frequencies above half the sample rate, and these fold back as wrong tones. So the grid runs `OS` times per
+sample and the results are averaged. Compared with 16× (9×9 nodes, hard strike):
 
-- `alpha < 0.55`: **locked period-1** (the forced response tracks the drive).
-- `alpha in [0.55, 0.90]`: **route to chaos**, periods of 2, 3, 4, 6 and chaotic
-  bands (the hardening `alpha*u^2` stiffness destabilises the locked orbit).
-- `alpha > 0.90`: **re-locks to period-1** as the `gamma2_max` clamp saturates
-  the local stiffness and removes the amplitude dependence.
-
-This is the Duffing-style hardening-oscillator cascade: rich and genuinely
-chaotic, but the clamp plus saturating state keep it bounded (next section).
-
----
-
-## 4. Bounded output (no divergence)
-
-Across the entire `alpha` x amplitude sweep the output stays inside the Q1.23
-range and never pins to a rail: **bounded = true everywhere**. The two
-structural guards do their job (README §2):
-
-- `gamma2_local = clamp(..., 0, gamma2_max)` with `gamma2_max = 0.451 < 1/2`
-  keeps the scheme inside the stable region (issue #3);
-- saturating Q1.23 state arithmetic turns any blow-up energy into soft
-  saturation rather than wrap-around or Nyquist buzz.
-
----
-
-## Operating envelope
-
-| Knob | Recommendation |
+| OS | Signal to error |
 | --- | --- |
-| `alpha` | `< 0.2` near-linear / clean; `0.2..0.5` musical brightening; `~0.55..0.9` bounded chaos; clamp re-locks above |
-| drive amplitude | primary brightness/chaos control alongside `alpha`; THD rises with level |
-| oversampling | 4x sensible default; raise to 8x for hard or chaotic patches |
-| `gamma2_max` | `0.451` (issue #3); do not raise to/above `0.5` or the clamp stops protecting the CFL limit |
+| 1 | -8.7 dB |
+| 2 | -5.0 dB |
+| 4 | +0.3 dB |
+| 8 | +10.0 dB |
 
-Plots (`model/outputs/chaos_characterization.png`: aliasing floor, THD map,
-bifurcation diagram) are produced by `chaos_study` when a graphics toolkit is
-available.
+Oversampling reduces aliasing and does not remove it. The default is 4. For very hard or chaotic sounds 8 is better, if the
+[clock budget](timing_budget.md) allows it. The average is a simple filter; a better one is possible later.

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:cfd20a0f240f7e3865f306f00087841e95b3c6fc75884a666673d1ce9ac1dc58",
+  "claims": [
+    {
+      "id": "claim_7d5c4ce0cdcb4702aaf87f997408c9ab",
+      "statement": "synth_top uses one reset for both clock domains and notes that a real build should synchronise it per domain.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/synth_top.vhd#L24-L25",
+          "version": "repo-lines-v1:sha256:d7cc710b13e6d3bfda2964cac3668b58416374d94de8bc6b55fe32c485fc9238:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjljYWQ3NWE3NDM3MDMzNzQyZDQ4M2ZmYzlmNjlkNDUyZTM5ZmRiZmJiNmMwYzJkMmFhN2NmNjE4MTMzM2Q3NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzdiZGM3ODBkOGNjYzAyYThjMWY2ZWNmYzUwODJmYmM0YWJmMjY1MDgyZTViYTUxYTFiZDA1OWU5MGJkNzJmOCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDBmMWU4YjY0M2ZkM2UxMzNiNTYyY2RmMjhlNjU1ZGE2MjVlZGJiM2MwMGM4MjM5YTZkMDEwNmM1MjIyMGQ0ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMjA4NGI4YWZmYjQ1OGQ5YzZkMTIyNDk3ZDQyODY3NzA4OGIyOGYzZTFhYzQyNTFjMGU4YmEwNjA3ZmQ1MjY2ZSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_4492934f15244537a41647371edc926b",
+      "statement": "latency_tb requires the compute latency to stay within a sample and the end-to-end latency to be at most 8 frames.",
+      "evidence": [
+        {
+          "resource": "repo://src/tb/latency_tb.vhd#L187-L187",
+          "version": "repo-lines-v1:sha256:a3326d554043c3dd1faf204ecc0d313ec0e6c0eb32e9db650c282c135b4997e3:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYTMzMjZkNTU0MDQzYzNkZDFmYWYyMDRlY2MwZDMxM2VjMGU2YzBlYjMyZTlkYjY1MGMyODJjMTM1YjQ5OTdlMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTMzMjZkNTU0MDQzYzNkZDFmYWYyMDRlY2MwZDMxM2VjMGU2YzBlYjMyZTlkYjY1MGMyODJjMTM1YjQ5OTdlMyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGU0NWU0ZWQwYzU1MGVhMmYzY2FlNDVhYTY4ZTM5N2Q3ZjViYWJjMzZjYjZkYTczNDY5OWM1MTlhZWY0MDQ2ZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMWVmNzIzZjFkYmU1ZmNjY2YxMDU2ZTllZDA4OTdjZGQzMjM5ZWIwNTAwMzJkMjIzNTY4MWZhMDNhNTZlMmZjYyJ9"
+        },
+        {
+          "resource": "repo://src/tb/latency_tb.vhd#L228-L228",
+          "version": "repo-lines-v1:sha256:f4e45dc65dd035b0a57bde4b7b8bbc8aa9a0e27c67247cc12c57fab8e51e5d84:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZjRlNDVkYzY1ZGQwMzViMGE1N2JkZTRiN2I4YmJjOGFhOWEwZTI3YzY3MjQ3Y2MxMmM1N2ZhYjhlNTFlNWQ4NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjRlNDVkYzY1ZGQwMzViMGE1N2JkZTRiN2I4YmJjOGFhOWEwZTI3YzY3MjQ3Y2MxMmM1N2ZhYjhlNTFlNWQ4NCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmFkMjM1MjI0Y2U5MjZiMzRiZWQ4Y2MxZjZmNDIyMGM4N2RiZTIyOGNjMjRlZjAzYjAzYTA5ZjlhZjZjYTVmMCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZWQ4M2E2OWRhMmExNTVkNWZiZjA4NTQ2MTczYzlhMTMxMzc0MmI2OWYyN2IxYzg2MTFmMGRjNWY1MTczN2JhZCJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

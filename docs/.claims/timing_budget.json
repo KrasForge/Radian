@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:35d118b04affcaf02613077fc2e0b6b9263b9fafe35eaed04d9fba45b38d4730",
+  "claims": [
+    {
+      "id": "claim_439c6233128e465196d723e6706768e4",
+      "statement": "On the 8x8 time-multiplexed mesh, a step with stiffness takes 322 clocks, or 1288 clocks per frame at OS=4.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/grid_mesh_tdm.vhd#L20-L24",
+          "version": "repo-lines-v1:sha256:38c231606d0560f0e69579605ec0366ca5e90a8f0a3b2a150016898aa990a742:eyJzZWxlY3RlZExpbmVDb3VudCI6NSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZDA0NmRiMTZkYzg5ZDRhZjk0YTU3ZjUzZmQwOWZkODExMWY2Mzg1YjY3NmM5YjI2ZDBmYzc3NzhlNmFiMTUzYyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMzQyYWFhZWFkYTcxZWFkNGIwZmNmOWRkOGRhMDEzOTVmMDFiNzJjOTEwN2Q3NzdlOTdkZjg0Nzc1M2U1MDI3NiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZmZhMTc0YmUzMzZhMTgzNDZiMmJjZjQzYmMyYmYyOTAwZjIyZWY5ZmMzZjRlZWIxZGZjYjhmYmU2YmNmZjg5OCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiM2M0ZmZiYTliY2RmNmFhZTg2YjZlNzdiMDY1NjNjZDBlODhhMGYwYWNhNGQ3N2NmOWIxZjljOTQ5NDc5MjAzMSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_a9d03504bbae4785b99dedf95b8d5b89",
+      "statement": "With stiffness the time-multiplexed mesh uses four gather clocks and one update clock per node; without it, one clock per node.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/grid_mesh_tdm.vhd#L6-L8",
+          "version": "repo-lines-v1:sha256:2bb9eb96769a1b3ddfeee2b500f74b1300482fc53f1f9f0604bc5cccf4b248c8:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGI3M2MyNTQ2NTlkMWUzMmYxOTk4ODkyNDRiYjM0M2ExOTY2YmNiMjVlMGMxNWIxMmY4ZDdjMmJjOWY4N2RkZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTg4NmM0MWE3NmUyNDliMWE4NTE2NGJhYmZiYWRiMzk5OGIzNjczZThjNDQyNTRkYjQ5MzA1YmY4N2E5MmIyNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzMzYmE3Nzk3M2UwOWNlYjIwMDJhM2Q4MDBjYzY2OTQ3Yzc1OTAyYzBlNDE3OTI4MWVmMjA2MjExMmNlYzM0NCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNmZWVhYzMxMThkZjhjMDBhNGRmOTVlMTlkZmZhMDA5YWFjMjEyY2ZmOTMxMzFmMWJmNzQ0MTU2N2MxN2JlOSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_77605c95fbfc4108a17d72abc3bf0e24",
+      "statement": "latency_tb measures mesh_resonator and top_resonator with the default, spatial mesh.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/mesh_resonator.vhd#L49-L49",
+          "version": "repo-lines-v1:sha256:acd0042f472338beeb73ff8f9c9496898e683f9b6435f52d4ba9451971931426:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYWNkMDA0MmY0NzIzMzhiZWViNzNmZjhmOWM5NDk2ODk4ZTY4M2Y5YjY0MzVmNTJkNGJhOTQ1MTk3MTkzMTQyNiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYWNkMDA0MmY0NzIzMzhiZWViNzNmZjhmOWM5NDk2ODk4ZTY4M2Y5YjY0MzVmNTJkNGJhOTQ1MTk3MTkzMTQyNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMGFhOTA2NDY3OTI3YjA1ZWQ3ZmYwN2VlYjdkZDk2NGIxMTZmMzFlOWY5NzEwYTkzNGU3YWZhZTIxYTMyMzFjZSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTcwMGZiMzBkOGRjNTdiMzhmZGU1YmJhNjc1YTc0NzBkZjhiMTVkNGJkYzc5NDU4ZGExYTQ1Y2M4MDYwOGI1ZCJ9"
+        },
+        {
+          "resource": "repo://src/tb/latency_tb.vhd#L110-L111",
+          "version": "repo-lines-v1:sha256:ac2ac69d3fab494889844b9bb15526969287526508cde74d5036645fde535bbd:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiMzU1MDA4NmIzNmJiNzM2ZjBmYTBlODc0YTg1N2I4MmJkNTMzNmYwMTVkNjQ5YmI0NTQxOGE1NTdkZjRlMTQ3ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjE4YTJjZWE5YWFlNmU4NDZjNTBhOWZkNzFiODI0ZTY0ODMyNzhmMjdjZjNlMTRiZTY3YzI5MTc4MWMxM2JkMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNWVlZGVkZDY2YzU0NjIyYTRkMzllM2RlYTY4Y2U0YTg1MDczMDExNjJkNDNkODkzMmFhYzEwOWE1YjBiOTRmZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTBjMDQ1OTlkOWZiNGEwYWY1MmYyNjk3MWQyMTc2OTk2MzUxYWQyMWY3OTRkNWVlNGYwZjYxNTI5ZTZiNTlkNSJ9"
+        },
+        {
+          "resource": "repo://src/tb/latency_tb.vhd#L116-L117",
+          "version": "repo-lines-v1:sha256:67b4c67b2c759a2d222fd0a820976972a6e38471a29c744e316ae8b5c949cf3a:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDcyNzUwMmY5MTY3ZDYzYTM3OWYyYzQxZTZmNWY1N2E0ODM1NGY3MzA5Y2M4MDM3OGFlMmQ5YTI0YTBkZjY4NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjE4YTJjZWE5YWFlNmU4NDZjNTBhOWZkNzFiODI0ZTY0ODMyNzhmMjdjZjNlMTRiZTY3YzI5MTc4MWMxM2JkMiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOWNmMTBlNmZmNDYzMzVjMjJlNzM4OTJmYTdkNDYyZThkOTkyYjg1OWZjM2ZhODkwOTA4N2UyYmJhZDI3YzA5YiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjc2MTVkMWExYmFjMzk2ZmNkNDVhMjQyNjU5ZWY0OWRlNjIyMjYwOWM0MjVmYThmOTBhYWRhNTY5YjA0ODg3MyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

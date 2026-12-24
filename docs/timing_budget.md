@@ -1,83 +1,61 @@
-# Sample-strobe timing and cycle budget
+---
+type: reference
+title: "Timing budget and oversampling"
+description: "How many clocks a sample allows, what each kind of grid needs, and what this means for latency."
+tags: ["timing", "performance", "oversampling"]
+verified:
+  - by: openwiki/0.11.0
+    at: 2026-12-24T00:25:54.175Z
+sources:
+  - id: openwiki-source-d9c6b054bca1dfd56dcc6097
+    resource: repo://src/rtl/grid_mesh_tdm.vhd
+  - id: openwiki-source-5789aa30aa958b9d84bb3dba
+    resource: repo://src/rtl/mesh_resonator.vhd
+  - id: openwiki-source-eb349cc22669fee00c5c0e0b
+    resource: repo://src/tb/latency_tb.vhd
+generated: { by: "claude-code", at: "2026-12-24T00:25:54.175Z" }
+---
 
-The mesh advances one time-step per audio sample, strobed from the I2S word
-clock (README §3). [`src/rtl/sample_strobe.vhd`](../src/rtl/sample_strobe.vhd)
-crosses LRCLK into the system-clock domain (two-flop synchroniser + rising-edge
-detect) and emits one clean single-cycle `frame` pulse per audio sample.
-Oversampling sub-steps are sequenced from that pulse by `mesh_resonator`.
+# Timing budget and oversampling
 
-## Cycle budget per audio frame
+At 100 MHz and 48 kHz there are about **2083 clocks per sample**. All `OS` steps of the grid must fit.
 
-At a 100 MHz system clock and `f_s = 48 kHz`:
-
-```
-cycles / frame = 100e6 / 48e3 ~= 2083
-```
-
-The whole mesh sweep for one sample (all `OS` oversampled time-steps) must fit
-inside those ~2083 cycles.
-
-### Fully-spatial mesh (one PE per node)
-
-Every node updates in parallel, so one mesh time-step costs only the PE
-pipeline plus the sequencer handshake. Measured from `mesh_resonator` (OS=4,
-256 frames): ~28 cycles per frame, i.e. **~7 system clocks per oversampled
-step** (4-stage `node_element` latency + the strobe/`valid` handshake).
-
-| OS | cycles / frame (~7 x OS) | % of 2083-cycle budget |
+| Grid | Clocks per step | Per sample at OS = 4 |
 | --- | --- | --- |
-| 1x | 7 | 0.3% |
-| 2x | 14 | 0.7% |
-| 4x | 28 | 1.3% |
-| 8x | 56 | 2.7% |
-| 16x | 112 | 5.4% |
+| spatial, any size | about 7 | about 28 |
+| time-multiplexed 8×8, STIFFNESS 0 | about 66 | about 264 |
+| time-multiplexed 8×8, with STIFFNESS | 322 | 1288 |
 
-So a fully-spatial mesh has enormous headroom: oversampling up to roughly
-`OS = 2083 / 7 ~= 290` still fits within one sample period. Grid size does not
-change this number (the nodes update concurrently); it changes area, not time.
+- **Spatial** (`grid_mesh`): one arithmetic unit per node. Fast, but large.
+- **Time-multiplexed** (`grid_mesh_tdm`): one unit visits all nodes in turn. Small, but slower. This is what a playable build
+  uses. Both give exactly the same result.
 
-### Time-multiplexed mesh
+Stiffness needs eight more neighbours. The time-multiplexed grid reads them in four extra clocks per node, so a node takes
+five clocks instead of one.
 
-The current `grid_mesh_tdm` implementation serializes the raster through one
-shared arithmetic path. With STIFFNESS=0 it keeps the original one-node-per-clock
-sweep. Nonzero STIFFNESS needs the diagonal and second axial ring of the
-13-point biharmonic stencil, but it does **not** add eight simultaneous memory
-read ports: four gather states fetch two extra taps per clock, then the normal
-node-update state runs.
+## Before you change a size
 
-For the production 8x8 grid:
+```text
+clocks ≈ nodes × (1, or 5 with STIFFNESS) × OS + a little
+```
 
-| TDM mode | clocks / mesh step | OS=4 mesh clocks / audio frame |
-| --- | ---: | ---: |
-| STIFFNESS=0 | legacy ~66 | ~264 |
-| STIFFNESS>0 | **322 measured** | **1288** |
+| Setting | With STIFFNESS | Fits? |
+| --- | --- | --- |
+| 8×8, OS 4 | 1288 | yes |
+| 8×8, OS 8 | about 2580 | no |
+| 16×16, OS 4 | about 5100 | no |
+| 16×16, OS 4, never stiff | about 1030 | yes |
 
-`stiffness_tb` pins the 322-clock nonzero-stiffness value. The surrounding
-`mesh_resonator` FIRE/WAIT handshake adds only a few clocks per substep, so a
-stiff OS=4 voice remains around 1.3k clocks/frame, below the 2,083-clock budget
-at 100 MHz / 48 kHz. Voices are separate TDM engines and run in parallel, so
-polyphony consumes area rather than multiplying this per-frame latency.
+The lower three rows are calculated, not measured. Nothing in the hardware prevents a preset with STIFFNESS on a grid that
+is too large for it.
 
-Larger grids or higher OS must be re-budgeted: nonzero stiffness costs roughly
-five raster clocks per node in the current implementation, while membrane mode
-retains the legacy one-clock raster path.
+Voices work side by side and do not add up. The effects run between the samples and need few clocks.
 
-## Post-mesh FX latency
+## Latency
 
-The effects are handshake-driven between audio frames, not part of the mesh
-oversampling sweep. `fx_master_bus` accepts one post-FDN sample and returns it
-after three additional 100 MHz clocks (shared left/right compressor gain plus
-output), about **0.14%** of the 2,083-clock frame budget. Parameter smoothing,
-master crossfade and FDN modulation update once per 48 kHz sample and do not add
-block buffering. The four-voice retrigger/steal mixer now needs only nine system
-clocks for its shared fade interpolation, also negligible versus 2,083 clocks
-per frame. The musical mesh's legacy velocity/exciter-shaped strike uses the existing oversample substeps, while high-frequency damping and anisotropy are computed during the normal node update. RIM compliance is applied during the ordinary boundary-neighbour fetch. STRIKE SIZE/X/Y only change the per-node forcing comparison/weight during the same raster, and fractional pickup interpolation captures its four corner samples as the raster already visits them. The #87 physical mallet likewise adds **no extra raster state**: its two scalar hammer states advance on the existing mesh strobe, while the actual strike-point contact corners are captured during the normal TDM raster (the spatial backend reads them directly). STIFFNESS is the exception: when nonzero it activates the four two-tap gather states described above for the wider plate stencil; when zero those states are bypassed exactly.
-No audio clock, panel, or PCB change is needed.
+There is no block of samples to wait for. `latency_tb` measures:
 
-## Conclusion
-
-The single-cycle `frame` strobe plus the `mesh_resonator` sequencer completes
-the configured production 8x8/OS=4 mesh within one audio sample period in both
-membrane and stiff-surface modes. Fully-spatial leaves large timing headroom;
-for TDM, larger grids or higher oversampling must be checked against the formulas
-above, especially when STIFFNESS is nonzero.
+- 27 clocks (270 ns) from the start of a sample to the result, for the **spatial** grid. The time-multiplexed grid needs the
+  time in the table above, up to about 13 µs, which is still within the same sample.
+- 2 samples (about 42 µs) from I2S input to I2S output, measured with `top_resonator`, the simple version without MIDI and
+  effects.

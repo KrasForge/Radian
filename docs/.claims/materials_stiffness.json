@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:f25367ecc9203d79f7fc6f51f59e8f5c45033db5a0d9b25835459a19acb7b043",
+  "claims": [
+    {
+      "id": "claim_b334d164f9dc4118bb90d50ed09b4c15",
+      "statement": "The stiffness coefficient is mu2 = STIFFNESS/4096.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/physical_pkg.vhd#L183-L185",
+          "version": "repo-lines-v1:sha256:01903bfc9c2c6b5d8711ded164cc961d93a0e2391e983efbd37d144fed457248:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDlkOWVlOGNhMjI2N2E3MmNjODYxOGQ4MmVjZDRmYzU0MzBjN2I4Y2ZhN2E2YzYwZTEzNDYxNzJmYzRhZWEyMyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiOTA5ZTIwYTk4YjU4ZWNjM2ZlMTZjMDMxMWJjZmUwM2IyMmRkNWUzOTM5YTQ0YzYxNjg0ODRkOWI0YTg0MmNmZCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMDM1Y2FmZDkwYzEwNDA2NTI4OTE5Y2MzYmEyODdiNzIwZDg4NjU1YzFjMmRkOTVhMmJjNGQxOGQ0NWQxYjBiYSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiMDQzMWRmMGExODM3N2M4NWZiN2NlZDc1MDQ3OWRkYWNmMTgzOGU0ZDRjZWZhOTUwY2Q4N2MwZTlhNzc2YjBjNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_b9a62f8327de4351919d94fc4093f2da",
+      "statement": "With stiffness, the ceiling for gamma2 is lowered to the smaller of gamma2_max and 0.5 - 8*mu2.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/physical_pkg.vhd#L193-L201",
+          "version": "repo-lines-v1:sha256:d1017a301248f63f2b20605c67557443a45808cb1c48206f40b28674fb8693fc:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODhjOTA5MjkxYjk2NTgwMTY4YzEwMjQzNzg1ZGZlMzVlMGRhNmU5YTM2YzNkMTg0OWU4NzI3ZjAyZjUyNTlmNyIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMTdlMjQ5YzFkNTIxNjRjMDY5YTgxNThhYjdmNzc3YWEzZTdmYTAzMDcwYWE0Zjc0OTM5NTAxMjJkM2I4NmY5YyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2YyMTIzNGU5MzNmZTAzNDI1NGM2MDBjMzMzYjBhYzQ4MGRlNjZmMTI1NGZlNGYzMzEwY2YwMmQ4MzBhNGM1YyIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiOWE5MWYyYzEwMDQ0ZDYzZTI1NDJiZWFhMGU0YjM0OGU2OGRhMDExMDM1OGY0NGJhZWExOWRhNjk1NDI1YmE1NiJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_f1d1dbcb8384425fa5157088a67c2afc",
+      "statement": "The plate operator uses 13 points: 20 times the centre, -8 times the four neighbours, 2 times the diagonals and the four nodes two steps away.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/physical_pkg.vhd#L210-L212",
+          "version": "repo-lines-v1:sha256:a27965d6fcc4edbb4162dcdf11cd2a13ea7bc963524b2bcf2c3c1f313bec4b6d:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiYmUxZTc3ZTBkZTBjMWMzMTllODdlNjE2NDcyOGFjOTk4YzMyOTljODE2MWJjMTEwNzYxOTMzNzk0ZTIxNzhlYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZjM2Y2E1YjYzOGIwNmZlZWM0OTEyYTBkMjczZjNlODE0NTlmZGZiZjBiZjA1NWYyMDA4N2NhYjUwOTRkZDI5NSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiOTMxMjUxNWQ4ODhmYWU0MTE4ZGRlYmE4Mzk2NmI1NGNmODk1MWNjZDhlOTc4YTk3YTZmYzg3MTVlOTM4M2I1MSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYzQyODI0MGZmZGQyNDIwOGFhMjY5ODc3YTZmN2QyMjNkYjVjOWZlZjgzODFiY2E1YjMzNjExOGNkMmFkODhlNSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_7022923c207a4380811995b8c7802e6d",
+      "statement": "Wood, metal and glass add 2, -3 and 5 to the anisotropy control, limited to -8..7.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/physical_pkg.vhd#L147-L152",
+          "version": "repo-lines-v1:sha256:fd2eaf5225bbaffea3dae79eb5efd85e656b537a25a364de4db73eb9b115de4e:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNmRiNmIyNGFlMGM5ZGMxMmJmNWUzNGZkMGVkMmMxN2UyZTMwZDRmM2EyNmM3MTJlYmNjYTU1ODBkZjY2ZTZiNSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYTViY2Q0MTJmN2M0YTMwMDFiMDQ5MGU5MDY2ZjcyMTY1NDFlMWRlZmM0ZWE1ZmU2YzAzMmZkNjNhMjA1YjkyZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiM2E3MTE4NGFlMmIxODU5OTBkNDYyODc3MDhmZGVjMjg0ZjI5YzlmM2NhMTU4NjRlNzYxNGYyZDU1OWZmNDc2MCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNzBkN2I0MjAyNTA5ZjFkNGMxMTZlYTQ2YmJmYTUyNTA5NTU0YjI3ZWViOTRiMjcwMzBkYWMzNzlmNWZlOWM4YyJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

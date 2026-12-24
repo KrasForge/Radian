@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:4093fbfca3946b93c854ed9959c4a4fda6b401c42fc9fce20a905ed07fba934a",
+  "claims": [
+    {
+      "id": "claim_da21a70236ab4eb4a4bd98845a51e2d4",
+      "statement": "The node update computes a0 * (2*u_n - sigk1*u_nm1 + g2l*laplacian), with g2l = clamp(gamma2 + alpha*u^2, 0, gamma2_max).",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/fdtd_pkg.vhd#L100-L107",
+          "version": "repo-lines-v1:sha256:4d9ddb573acdfa145c46dcd10b46f07f96aba17da1e93569e90a16e1e7326efd:eyJzZWxlY3RlZExpbmVDb3VudCI6OCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOTdhMGMzNThjMDlmNzAyY2QyZjczZjA1ZDVlNDU4MTM3Zjc5ZmQ4ZWY2Njk2MTFkNzU0ZGE4OTA1NDhjZDA2NiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYmEwZjYwZWZkZGYxYzYzNjg4ZTMzMTRmNWU3MWM1N2E0YjEzMzA3NmFmYzFiN2ZiZjkzOTkyZTVjMmI1MTFkNyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYzMwM2M2OTliMjdiNTlkYmUyMGIxYTA5OGY5YjhkYTYyY2U5MTlkZjg2MGQ0MjY2M2YzN2Y4NGNhZjRjMzdlZiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNTNjZGRmZjA3YTBhZjY1ODQ4YTg4ZGQwMGM1ZjQyZWU5YTcyYzU3ODExNzRjZjI2Y2M2NWM3ZTkyYTViOTVkMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_e12ce828c2894c2b803507d98de5e322",
+      "statement": "node_element spreads the update over a pipeline of four clocks.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/node_element.vhd#L13-L18",
+          "version": "repo-lines-v1:sha256:745cfeaa9be5f1be2182ac9ea5de243cf51228765a2f8281e7fcaa0ecd2146c9:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiZWM5MmY3ZTJjODcwYjg1MWE1MzMyMmUwMDM1ZWQwZTk3NTNjNjdmOGE1OTc0ZDA5ZmQ0ZGVlNmMxYTViMjNhOCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZWFlZWVjMTJjNWM3ZTVjYjI3MDM5MzIxZGE1MWZkMTFkOWE4NjY5NWI1NTg2OWExODI3MTUzNDZkN2IzY2VhYyIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYTBlNTZmM2VhZTk4ZGQ3YjYxZTlmOGZhMGIzM2Q5YzczNDY2M2YxOTUxMTc1YTU0ODQ0ZmQ2OTM0OTljN2VjNSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNjFjZWIwNWZmMWMwNDk4ZTJiMTBlODk1NzlkMGM2ODE5YjNiNTg3YWEzZTdhNmMyOTM0YzQwNTVjMjJkM2JkMyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_64787db4d75d49448dddd1be1b8317ab",
+      "statement": "In musical voices, strikes on a free boundary are balanced.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/poly_voices.vhd#L242-L242",
+          "version": "repo-lines-v1:sha256:537f120e2fc7aa6cbd825f878f6a63667d882f3b4be4b3574824f91b5022946f:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNTM3ZjEyMGUyZmM3YWE2Y2JkODI1Zjg3OGY2YTYzNjY3ZDg4MmYzYjRiZTRiMzU3NDgyNGY5MWI1MDIyOTQ2ZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTM3ZjEyMGUyZmM3YWE2Y2JkODI1Zjg3OGY2YTYzNjY3ZDg4MmYzYjRiZTRiMzU3NDgyNGY5MWI1MDIyOTQ2ZiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiNTNkNGY3YmVlOTRiNmVmMGEyOTJjNTQwNTc3MGYwMzY5NjEwODllMTJkZmUyMGM1YzZmMjhjNTE4NDRlMWRiOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGFhYmY0YzNjZTFjMDFkZDEyZTQxYTdmM2I1MDZlMTAwZmRkOWQxMWVmNzBmNmUzNDRmMzVhMWRkZDMwMGVkYSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}

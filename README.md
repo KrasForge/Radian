@@ -8,14 +8,14 @@
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Status](https://img.shields.io/badge/status-simulation--verified%2C%20pre--hardware-orange)](#limits--non-goals)
 
-[See It](#see-it) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Verification](#capabilities--verification) · [Benchmarks](#benchmarks) · [Limits](#limits--non-goals) · [Docs](docs/README.md)
+[See It](#see-it) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Verification](#capabilities--verification) · [Benchmarks](#benchmarks) · [Limits](#limits--non-goals) · [Docs](docs/quickstart.md)
 
 ---
 
 ## See It
 
 <p align="center">
-  <img src="docs/media/images/case_hero.png" alt="RADIAN desktop instrument: six knobs labelled TENSION, DECAY, CHAOS and DRIVE, DELAY, REVERB, a push encoder, MIDI DIN and five patch jacks on a red front panel in a black case" width="820">
+  <img src="https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/case_hero.png" alt="RADIAN desktop instrument: six knobs labelled TENSION, DECAY, CHAOS and DRIVE, DELAY, REVERB, a push encoder, MIDI DIN and five patch jacks on a red front panel in a black case" width="820">
 </p>
 
 ```text
@@ -43,23 +43,23 @@ Rendered from the RTL itself, not from hardware (the FPGA has not been brought u
 | **Oxide Dub** | Free-boundary metallic dub with long tails, 96 BPM | [▶ 10 s](https://cdn.jsdelivr.net/gh/KrasForge/Courant@f79031551d7316b354aa7c6243a771c9426d3952/docs/media/audio/rtl_oxide_dub.mp3) |
 | **Kreuz Rhythm** | Metallic polyrhythm, 150 BPM | [▶ 10 s](https://cdn.jsdelivr.net/gh/KrasForge/Courant@f79031551d7316b354aa7c6243a771c9426d3952/docs/media/audio/rtl_kreuz_rhythm.mp3) |
 
-[![Gong Chorale spectrogram](docs/media/images/spectrogram_rtl_gong_chorale.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_gong_chorale.mp3)
-[![Chaos Swell spectrogram: the band smears while CHAOS is up, then turns clean again](docs/media/images/spectrogram_rtl_chaos_swell.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_chaos_swell.mp3)
-[![Plate Arpeggio spectrogram](docs/media/images/spectrogram_rtl_plate_arpeggio.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_plate_arpeggio.mp3)
-[![Mallet Groove spectrogram](docs/media/images/spectrogram_rtl_mallet_groove.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_mallet_groove.mp3)
+[![Gong Chorale spectrogram](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/spectrogram_rtl_gong_chorale.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_gong_chorale.mp3)
+[![Chaos Swell spectrogram: the band smears while CHAOS is up, then turns clean again](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/spectrogram_rtl_chaos_swell.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_chaos_swell.mp3)
+[![Plate Arpeggio spectrogram](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/spectrogram_rtl_plate_arpeggio.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_plate_arpeggio.mp3)
+[![Mallet Groove spectrogram](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/spectrogram_rtl_mallet_groove.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@a1daff8e3a3599e712c28fc31fcfe1d983a12df5/docs/media/audio/rtl_mallet_groove.mp3)
 
 ### Chaos off vs. chaos on
 
 The same strike on a 32×32 gong mesh in the float reference model ([`model/NLMesh2D.m`](model/NLMesh2D.m), the same update as the RTL): linear ($\alpha = 0$), then with chaos injection ($\alpha = 0.42$). Linear rings as clean fixed modes; with chaos, energy smears across the band after the hit and the partials bend as the mesh relaxes.
 
-[![A/B spectrogram: identical strike, linear vs chaos injection](docs/media/images/spectrogram_chaos_ab.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@main/docs/media/audio/chaos_ab.mp3)
+[![A/B spectrogram: identical strike, linear vs chaos injection](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/spectrogram_chaos_ab.png)](https://cdn.jsdelivr.net/gh/KrasForge/Courant@7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/audio/chaos_ab.mp3)
 
 <sub>The ceiling near 5 kHz is the highest mode the mesh can carry, $f_{\max} = \tfrac{f_s}{\pi}\arcsin(\gamma\sqrt{2}) \approx 4.9$ kHz here, not a filter.</sub>
 
 Slowed about 800×: on the left the wavefront spreads at one speed; on the right the loud centre stiffens, runs ahead and breaks into the ripples you hear as inharmonic partials.
 
 <p align="center">
-  <img src="docs/media/images/mesh_strike.gif" alt="Animated 32x32 FDTD mesh after a strike: linear vs chaos injection" width="720">
+  <img src="https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/mesh_strike.gif" alt="Animated 32x32 FDTD mesh after a strike: linear vs chaos injection" width="720">
 </p>
 
 ### The hardware
@@ -67,16 +67,16 @@ Slowed about 800×: on the left the wavefront spreads at one speed; on the right
 Two boards in a desktop case: a six-layer **Artix-7 mainboard** (XC7A50T, PCM5102A DAC, MCP3208 CV/pot ADC, opto-isolated MIDI) and a **panel board** 20 mm above it with six knobs, a push encoder, MODE switch, four LEDs and five jacks. Both are routed in KiCad 10; **neither has been fabricated** ([status](hardware/CURRENT_DESIGN.md)).
 
 <p align="center">
-  <img src="docs/media/images/case_xray.png" alt="See-through render of the RADIAN case: the panel board with its pots and jacks and the mainboard below it, inside a glass-like enclosure" width="760">
+  <img src="https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/case_xray.png" alt="See-through render of the RADIAN case: the panel board with its pots and jacks and the mainboard below it, inside a glass-like enclosure" width="760">
 </p>
 
 | Exploded: panel, boards, dock | Front panel |
 | :---: | :---: |
-| ![Exploded view: front panel, panel board, mainboard and desktop dock separated vertically](docs/media/images/cad/07_exploded_assembly.png) | ![Front panel seen straight on, with the TENSION / DECAY / CHAOS and DRIVE / DELAY / REVERB labels](docs/media/images/cad/03_panel_orthographic.png) |
+| ![Exploded view: front panel, panel board, mainboard and desktop dock separated vertically](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/cad/07_exploded_assembly.png) | ![Front panel seen straight on, with the TENSION / DECAY / CHAOS and DRIVE / DELAY / REVERB labels](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/cad/03_panel_orthographic.png) |
 | **Mainboard** | **Panel board** |
-| ![Mainboard, component side: Artix-7 FPGA, Samtec stack headers and Molex connectors](docs/media/images/cad/main_board_front.png) | ![Panel board, component side: six pots, push encoder, MODE switch, four LEDs and five jacks](docs/media/images/cad/panel_board_front.png) |
+| ![Mainboard, component side: Artix-7 FPGA, Samtec stack headers and Molex connectors](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/cad/main_board_front.png) | ![Panel board, component side: six pots, push encoder, MODE switch, four LEDs and five jacks](https://raw.githubusercontent.com/KrasForge/Radian/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/images/cad/panel_board_front.png) |
 
-More angles, both board sides and the module without its dock: [CAD views](docs/media/cad_views.md).
+More angles, both board sides and the module without its dock: [CAD views](https://github.com/KrasForge/Radian/blob/7516b928d41d76365db98a4b93896fa74cd7d400/docs/media/cad_views.md).
 
 ---
 
@@ -127,8 +127,8 @@ Render audio, estimate resources, or build for the board:
 
 ```bash
 octave-cli --eval "demo_render"                    # float-model polyphonic demo audio (run in model/)
-docs/media/scripts/rtl/build_renderer.sh build     # cycle-accurate RTL audio renderer (Verilator)
-docs/media/scripts/make_media.sh                   # regenerate README audio, spectrograms, renders, 3D models
+tools/media/scripts/rtl/build_renderer.sh build     # cycle-accurate RTL audio renderer (Verilator)
+tools/media/scripts/make_media.sh                   # regenerate README audio, spectrograms, renders, 3D models
 cd syn/yosys && ./report_util.sh                   # DSP / LUT / FF estimate (open-source)
 vivado -mode batch -source syn/vivado/build_synth.tcl  # Arty A7 place & route; fails on negative slack
 ```
@@ -145,7 +145,7 @@ When it runs on a board, the instrument is played over **5-pin MIDI** (31250 bau
 | `make -C sim clean` | — | Remove the GHDL work library and waveforms |
 | `NVOICES` | `4` (board) | Number of independent polyphonic meshes in `poly_voices` / `synth_top` |
 | `NX`, `NY` | `8`, `8` | Mesh dimensions per voice |
-| `OS` | `4` | Mesh oversampling factor (anti-aliasing quality vs. cycle budget); see [`docs/oversampling.md`](docs/oversampling.md) |
+| `OS` | `4` | Mesh oversampling factor (anti-aliasing quality vs. cycle budget); see [`docs/timing_budget.md`](docs/timing_budget.md) |
 | `TIME_MUX` | `true` (board) | `true`: one shared PE per voice (`grid_mesh_tdm`); `false`: one PE per node (`grid_mesh`) |
 | `syn/vivado/build_synth.tcl` | — | Non-project flow for `arty_synth` (Arty A7 + Pmod I2S2), timing gate on |
 | `syn/vivado/build_arty.tcl` | — | Non-project flow for the bare `top_resonator` |
@@ -179,7 +179,7 @@ flowchart LR
 * **Spatial vs. time-multiplexed mesh:** the same `mesh` wrapper selects, at synthesis time, either one PE per node ([`grid_mesh.vhd`](src/rtl/grid_mesh.vhd), O(N²) DSP, lowest latency) or one shared PE swept across the grid ([`grid_mesh_tdm.vhd`](src/rtl/grid_mesh_tdm.vhd), ~18 DSP per voice *independent of grid size*). At 100 MHz / 48 kHz there are ~2083 system clocks per sample, enough to sweep an 8×8 grid at 4× oversampling with stiffness on. Time-multiplexing is the only way polyphony fits an Artix-7.
 * **Two clock domains, two crossings:** the FPGA is I2S master ([`i2s_clkgen.vhd`](src/rtl/i2s_clkgen.vhd)); [`sample_strobe.vhd`](src/rtl/sample_strobe.vhd) brings LRCLK into `sys_clk` as the per-frame pulse that advances the mesh. The only data crossings are a two-flop synchroniser on serial MIDI and an MCP handshake ([`cdc_word.vhd`](src/rtl/cdc_word.vhd)) for the stereo output word.
 
-Deep-dive design notes: [`docs/`](docs/README.md) — start with [`derivation.md`](docs/derivation.md), [`cfl_derivation.md`](docs/cfl_derivation.md), [`fixed_point_analysis.md`](docs/fixed_point_analysis.md) and [`synth_top.md`](docs/synth_top.md).
+Deep-dive design notes: [`docs/`](docs/quickstart.md) — start with [`derivation.md`](docs/derivation.md), [`fixed_point_analysis.md`](docs/fixed_point_analysis.md) and [`synth_top.md`](docs/synth_top.md).
 
 ---
 
@@ -188,11 +188,11 @@ Deep-dive design notes: [`docs/`](docs/README.md) — start with [`derivation.md
 Everything below is verified **in simulation**. Nothing is claimed to work on hardware until it has been brought up.
 
 * **Bit-exact numerics:** the non-linear mesh, impulse response, boundaries, pickups, plate stiffness and physical mallet replay golden traces from independent models ([`nl_reference.m`](model/nl_reference.m), [`stiffness_reference.py`](model/stiffness_reference.py), [`mallet_reference.py`](model/mallet_reference.py)) step for step with zero mismatches.
-* **Stability:** the CFL clamp keeps hard, high-CHAOS strikes bounded and decaying; the von Neumann proof and margin are in [`docs/cfl_derivation.md`](docs/cfl_derivation.md).
+* **Stability:** the CFL clamp keeps hard, high-CHAOS strikes bounded and decaying; the von Neumann proof and margin are in [`docs/derivation.md`](docs/derivation.md).
 * **Playable top end to end:** MIDI or CV → note mapping → preset merge → 4 polyphonic time-multiplexed meshes → FX → CDC → I2S, exercised as a whole in `synth_top_tb`, `poly_tb` and `preset_top_tb`.
-* **Latency:** a strike reaches the mesh output in 27 system clocks (270 ns), and the full path through I2S in, compute, CDC and I2S out takes 2 audio frames with no block buffer (`latency_tb`).
+* **Latency:** a strike reaches the output of a spatial mesh in 27 system clocks (270 ns); the time-multiplexed mesh of a playable build needs up to about 1,300 clocks (13 µs), still within one sample. The full path through I2S in, compute, CDC and I2S out takes 2 audio frames with no block buffer (`latency_tb`).
 * **Clock-domain safety:** words cross asynchronous `sys_clk`/`bclk` with no loss or corruption (`cdc_word_tb`), backed by matching `set_clock_groups` / `set_bus_skew` constraints ([`docs/timing_closure.md`](docs/timing_closure.md)).
-* **Musical calibration:** discrete-mesh pitch table tracks MIDI notes (`pitch_calibration_tb`), and the 2026-09-16 repair's listening acceptance is recorded in [`docs/sound_engine_repair.md`](docs/sound_engine_repair.md).
+* **Musical calibration:** discrete-mesh pitch table tracks MIDI notes (`pitch_calibration_tb`); see [`docs/midi.md`](docs/midi.md).
 * **Board-side peripherals:** MCP3208 SPI scanning for pots and CV (`adc_mcp3208_tb`) and the PLAY/EDIT panel controller (`panel_ctrl_tb`).
 
 <details>
@@ -238,7 +238,7 @@ Measured on the RTL in simulation (`make -C sim`, reports from `latency_tb` and 
 
 | Workload / Metric | Baseline | RADIAN | Notes |
 | :--- | :--- | :--- | :--- |
-| Compute latency, strike → output sample | CPU plugin: host buffer, ~0.7–6 ms | **27 clocks = 270 ns** (1.3% of a sample period) | `latency_tb` [A], `mesh_resonator` |
+| Compute latency, strike → output sample (spatial mesh) | CPU plugin: host buffer, ~0.7–6 ms | **27 clocks = 270 ns** (1.3% of a sample period) | `latency_tb` [A], `mesh_resonator` |
 | End-to-end latency over I2S | Block-buffered design: ≥ 32 frames | **2 frames ≈ 42 µs** at 48 kHz | `latency_tb` [B], `top_resonator`; asserted ≤ 8 frames |
 | Clocks per audio frame, 8×8 TDM, OS=4, STIFFNESS>0 | Budget: 2083 (100 MHz / 48 kHz) | **1288** (62%) | `stiffness_tb` measures 322 clocks per mesh step |
 | Clocks per audio frame, spatial mesh, OS=4 | Budget: 2083 | **~28** (1.3%) | Independent of grid size |
@@ -277,7 +277,7 @@ Full methodology and raw numbers: [`docs/resource_budget.md`](docs/resource_budg
 - The demo clips predate the FX chain, the physical mallet and plate stiffness; they are the dry resonator.
 - The measured 5 V draw on a real board is unknown (estimated ~0.30 A); it decides whether a Eurorack +5 V rail can power it.
 - Eurorack use needs an adapter cable (fuse + reverse-polarity diode) for power and a resistor per CV channel for ±5 V input; modular-level audio output would need new circuitry (the board is 4.5 dB below it).
-- The board's CV divider gives 819.2 codes per volt, so `cv_frontend` must be instantiated with `CV_SCALE = 960`, `CV_SHIFT = 16` for 1V/oct tracking.
+- The board's CV divider gives 819.2 codes per volt, so `cv_frontend` needs `CV_SCALE = 960`, `CV_SHIFT = 16` for 1V/oct tracking. `synth_top` does not pass these on yet; see [`docs/cv.md`](docs/cv.md).
 - Three `power_pin_not_driven` ERC findings on the panel board are accepted by design; see `hardware/panel/INTEGRATION.md`.
 - The 3D renders use parametric stand-in bodies; the actual-part STEP assembly is not committed.
 - Intentional deviations from the reference model are logged in [`docs/deviations.md`](docs/deviations.md).
@@ -316,8 +316,8 @@ Courant/
 │   └── stack/                  # shared mezzanine stack contract
 ├── RADIAN_PCBs_and_case/       # board + case exports and CAD validation reports
 ├── RADIAN_actual_parts_CAD/    # actual-part assembly and collision validation reports
-├── docs/                       # derivations, per-feature notes, budgets, deviations log
-│   └── media/                  # demo audio, spectrograms, renders, 3D models + regeneration scripts
+├── docs/                       # wiki: derivation, controls, budgets, boards, open points
+├── tools/media/                # programs that make the demo audio, spectrograms, renders and 3D models
 └── MILESTONES.md
 ```
 
@@ -329,7 +329,7 @@ Courant/
 * [x] **Playable instrument in RTL** — MIDI, CV, polyphony, presets, front panel, physical mallet, plate stiffness and FX chain.
 * [x] **Custom boards routed** — six-layer XC7A50T mainboard and four-layer panel board, 0 DRC errors.
 * [ ] **Vivado sign-off for the XC7A50T build** — confirm LUT fit and timing closure for the four-voice `synth_top` at 97% DSP.
-* [ ] **Arty A7 + Pmod I2S2 bring-up** — first sound from real silicon; see [`docs/codec_bringup.md`](docs/codec_bringup.md).
+* [ ] **Arty A7 + Pmod I2S2 bring-up** — first sound from real silicon; see [`docs/timing_closure.md`](docs/timing_closure.md).
 * [ ] **Fabricate and bring up the custom boards** — rails, JTAG, configuration, audio; measure the real 5 V draw.
 * [ ] **Eurorack variant** (optional) — power adapter, bipolar CV scaling, modular-level output stage.
 
@@ -339,6 +339,6 @@ Detailed checklist: [`MILESTONES.md`](MILESTONES.md).
 
 ## Documentation, References & License
 
-* **Docs:** [`docs/README.md`](docs/README.md) indexes every design note; [`hardware/CURRENT_DESIGN.md`](hardware/CURRENT_DESIGN.md) covers the boards.
-* **References / lineage:** the finite-difference time-domain method for the 2D wave equation and its Courant–Friedrichs–Lewy stability condition; tension-modulated non-linear plates and gongs; and the digital waveguide / FDTD mesh line of physical-modeling synthesis. Derivations specific to this design are in [`docs/derivation.md`](docs/derivation.md) and [`docs/cfl_derivation.md`](docs/cfl_derivation.md).
+* **Docs:** [`docs/quickstart.md`](docs/quickstart.md) is the start page of the wiki; [`hardware/CURRENT_DESIGN.md`](hardware/CURRENT_DESIGN.md) covers the boards.
+* **References / lineage:** the finite-difference time-domain method for the 2D wave equation and its Courant–Friedrichs–Lewy stability condition; tension-modulated non-linear plates and gongs; and the digital waveguide / FDTD mesh line of physical-modeling synthesis. Derivations specific to this design are in [`docs/derivation.md`](docs/derivation.md).
 * **License:** Licensed under the [MIT License](LICENSE).

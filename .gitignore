@@ -29,10 +29,10 @@ sim/*.txt
 **/__pycache__/
 /src/tb/*_trace.txt
 
-# README media: docs/media/scripts/make_media.sh
-!docs/media/images/*.png
-!docs/media/images/cad/*.png
-docs/media/audio/wav/
-docs/media/scripts/node_modules/
-docs/media/scripts/.textures/
-docs/media/scripts/.frames/
+# Generated media: tools/media/scripts/make_media.sh
+tools/media/images/
+tools/media/audio/
+tools/media/3d/
+tools/media/scripts/node_modules/
+tools/media/scripts/.textures/
+tools/media/scripts/.frames/

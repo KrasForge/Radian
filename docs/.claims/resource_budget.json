@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:2587b619418a0c9677faf1ef6ab25dc7cbe5536d0a24ff6da83245041a8fa9de",
+  "claims": [
+    {
+      "id": "claim_236cc7925e7a414c93c109267aa9e395",
+      "statement": "synth_top defaults to TIME_MUX false.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/synth_top.vhd#L57-L57",
+          "version": "repo-lines-v1:sha256:474e943569ba12bc38103f386dd5493e3cb699185566d9d0c71d597669ce204e:eyJzZWxlY3RlZExpbmVDb3VudCI6MSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNDc0ZTk0MzU2OWJhMTJiYzM4MTAzZjM4NmRkNTQ5M2UzY2I2OTkxODU1NjZkOWQwYzcxZDU5NzY2OWNlMjA0ZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNDc0ZTk0MzU2OWJhMTJiYzM4MTAzZjM4NmRkNTQ5M2UzY2I2OTkxODU1NjZkOWQwYzcxZDU5NzY2OWNlMjA0ZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiYmRjYzMxMTk1MThjMDJhZTdlZTQ5ZDc4NWNiYjkzY2NkZjdmYTVmZmQ5MDc1ZjBkZThkNTIzMjE3MmZmOWVlYiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiYTA1YmU4ZWU4NmYwNjQ0Mjk4ZGNiMmI5MTczM2EyNWY1MTcwZTdiYWViMjY1YjIxNWQzOTE2MzdlYjE4MTMwNyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_8a5367f452a6458fbd34e445f6174c74",
+      "statement": "The time-multiplexed datapath needs about 18 DSP blocks regardless of mesh size.",
+      "evidence": [
+        {
+          "resource": "repo://src/rtl/grid_mesh_tdm.vhd#L9-L10",
+          "version": "repo-lines-v1:sha256:f36ae6fb82dd3b7be7954724d95cb415abf9e89129cbe01b764553a33c7eee71:eyJzZWxlY3RlZExpbmVDb3VudCI6MiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiOWRjOWIwNWY5OTI4MjhlYWU3NWU1MjhlNWIwYzk5YzAxNGJlZjIzOTIyNjVlOTVlMGQ0MTU5ODczYjM5YWJmMiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDYwYmJmMTM4ZjA5NWZmODFiMWQwOTgwOTZiOWEwOGUwOGJjNDY2NGZiZWVmMGMxNTYyYTE5YTdhODIxMzhiMCIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMmJiOWViOTY3NjlhMWIzZGRmZWVlMmI1MDBmNzRiMTMwMDQ4MmZjNTNmMWY5ZjA2MDRiYzVjY2NmNGIyNDhjOCIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiNGI3MGM1YmRmYTFhNzJlYzU0MjczNzEyY2I1ZTk3ZDEzYjRkMjI5NTljNzc3Mjg5NzMwMjcxNDgxMThiYWY2NyJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_6a0d81a887744a469afc42a793c8be4f",
+      "statement": "The synthesis notes give 18 DSP per voice, none for the mallet and 23 for the effects chain, as planning data.",
+      "evidence": [
+        {
+          "resource": "repo://syn/README.md#L64-L69",
+          "version": "repo-lines-v1:sha256:458b97f744dc1ea895201006ad4aa075110e7db0232eadf70ede1f9dbf1b892f:eyJzZWxlY3RlZExpbmVDb3VudCI6NiwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNjY2N2M0NDI4MWE1MWE0ZjA1ZDhlZTY4OGFjODNhZGVmY2QyZjI3Zjg4ODliMmEzMTg1YTZiNjY0ZjE3NmUyZSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiYjJkMjAyYjU3MDNhMzY5OThiM2FhZjNlYjEzZTg5YWEwZmIwNDhhMjQzNjdhN2Y2NGM2OTVjNjBhODQ5YzRjZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZWZkNzljNThmN2ExNzUzOWJlOWVjNmE2ZGE1NmM1MDlhNmVmNmYzNjg4OWFiNTgwMmNmOWY1YjcxZDNkZjg0MiIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.11.0",
+    "at": "2026-12-24T00:25:54.175Z"
+  }
+}
